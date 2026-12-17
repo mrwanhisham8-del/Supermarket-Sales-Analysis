@@ -1,0 +1,17 @@
+# GitHub upload commands (run in VS Code Terminal)
+
+git init
+git status
+git add .
+git commit -m "Add supermarket sales analysis project"
+git branch -M main
+git remote add origin https://github.com/YOUR-USERNAME/supermarket-sales-analysis.git
+git push -u origin main
+
+# Later, after editing files:
+git add .
+git commit -m "Update sales analysis"
+git push
+
+# Replace YOUR-USERNAME with your GitHub username.
+# Create an empty repository on GitHub first.

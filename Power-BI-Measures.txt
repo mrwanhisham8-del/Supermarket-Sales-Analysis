@@ -1,0 +1,11 @@
+Total Sales = SUM('Supermarket-Sales'[Total])
+
+Total Transactions = DISTINCTCOUNT('Supermarket-Sales'[Invoice ID])
+
+Units Sold = SUM('Supermarket-Sales'[Quantity])
+
+Gross Income = SUM('Supermarket-Sales'[gross income])
+
+Average Rating = AVERAGE('Supermarket-Sales'[Rating])
+
+Average Sale = DIVIDE([Total Sales], [Total Transactions])

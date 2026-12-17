@@ -1,0 +1,1001 @@
+Invoice ID,Branch,City,Customer type,Gender,Product line,Unit price,Quantity,Tax 5%,Total,Date,Time,Payment,cogs,gross margin percentage,gross income,Rating
+214-13-5506,C,Naypyitaw,Member,Female,Food and beverages,79.66,7,27.88,585.5,2019-02-09,14:51,Ewallet,557.62,4.7619,27.88,8.2
+858-79-2424,C,Naypyitaw,Normal,Female,Food and beverages,18.48,6,5.54,116.42,2019-03-28,18:45,Ewallet,110.88,4.7619,5.54,8.7
+617-87-1434,A,Yangon,Member,Male,Fashion accessories,21.53,9,9.69,203.46,2019-02-10,15:22,Credit card,193.77,4.7619,9.69,9.6
+928-10-3615,B,Mandalay,Normal,Male,Fashion accessories,67.95,5,16.99,356.74,2019-03-15,15:26,Ewallet,339.75,4.7619,16.99,5.4
+204-21-7224,B,Mandalay,Member,Male,Health and beauty,59.91,9,26.96,566.15,2019-01-06,19:49,Credit card,539.19,4.7619,26.96,7.8
+926-15-8527,B,Mandalay,Member,Male,Food and beverages,78.23,8,31.29,657.13,2019-02-01,10:58,Cash,625.84,4.7619,31.29,9.4
+733-56-4150,C,Naypyitaw,Member,Female,Sports and travel,80.05,8,32.02,672.42,2019-01-18,14:28,Cash,640.4,4.7619,32.02,4.3
+975-39-2654,A,Yangon,Normal,Male,Electronic accessories,23.89,8,9.56,200.68,2019-03-02,20:44,Cash,191.12,4.7619,9.56,9.8
+479-55-4432,A,Yangon,Normal,Female,Sports and travel,39.32,10,19.66,412.86,2019-02-02,10:28,Ewallet,393.2,4.7619,19.66,5.1
+846-41-3677,C,Naypyitaw,Normal,Male,Fashion accessories,21.69,7,7.59,159.42,2019-02-12,13:13,Credit card,151.83,4.7619,7.59,8.0
+670-38-6313,C,Naypyitaw,Member,Female,Home and lifestyle,49.34,2,4.93,103.61,2019-03-16,16:42,Cash,98.68,4.7619,4.93,5.9
+374-18-4456,B,Mandalay,Normal,Female,Sports and travel,84.9,5,21.23,445.73,2019-03-13,19:23,Cash,424.5,4.7619,21.23,5.7
+569-28-5339,C,Naypyitaw,Member,Female,Home and lifestyle,71.42,7,25.0,524.94,2019-01-13,19:11,Credit card,499.94,4.7619,25.0,4.0
+864-84-8019,B,Mandalay,Normal,Male,Fashion accessories,80.82,8,32.33,678.89,2019-03-01,15:42,Ewallet,646.56,4.7619,32.33,8.7
+605-21-1771,C,Naypyitaw,Member,Female,Sports and travel,51.3,6,15.39,323.19,2019-02-20,10:08,Credit card,307.8,4.7619,15.39,4.7
+710-18-7304,B,Mandalay,Normal,Male,Sports and travel,70.16,7,24.56,515.68,2019-02-11,19:33,Credit card,491.12,4.7619,24.56,8.6
+796-24-9797,A,Yangon,Normal,Male,Food and beverages,67.12,6,20.14,422.86,2019-02-19,10:33,Cash,402.72,4.7619,20.14,5.8
+564-10-5315,A,Yangon,Member,Female,Health and beauty,12.77,4,2.55,53.63,2019-02-08,20:12,Cash,51.08,4.7619,2.55,6.5
+619-87-4258,C,Naypyitaw,Member,Male,Home and lifestyle,86.81,1,4.34,91.15,2019-01-21,19:03,Credit card,86.81,4.7619,4.34,5.7
+100-86-6310,C,Naypyitaw,Normal,Female,Food and beverages,36.42,5,9.11,191.21,2019-02-28,11:33,Cash,182.1,4.7619,9.11,8.7
+345-17-4946,B,Mandalay,Member,Female,Home and lifestyle,69.79,5,17.45,366.4,2019-02-06,14:48,Ewallet,348.95,4.7619,17.45,5.0
+884-26-3103,C,Naypyitaw,Normal,Female,Fashion accessories,12.04,2,1.2,25.28,2019-01-09,18:43,Credit card,24.08,4.7619,1.2,6.8
+316-79-4295,B,Mandalay,Normal,Male,Health and beauty,24.51,10,12.26,257.36,2019-02-14,20:09,Credit card,245.1,4.7619,12.26,8.2
+548-76-8397,B,Mandalay,Member,Female,Fashion accessories,50.15,2,5.02,105.32,2019-02-03,12:18,Cash,100.3,4.7619,5.02,7.8
+702-80-4770,A,Yangon,Member,Female,Food and beverages,42.56,10,21.28,446.88,2019-01-08,13:07,Credit card,425.6,4.7619,21.28,9.8
+334-18-1514,A,Yangon,Normal,Female,Electronic accessories,91.77,5,22.94,481.79,2019-03-04,15:15,Cash,458.85,4.7619,22.94,9.8
+597-37-9834,C,Naypyitaw,Member,Male,Fashion accessories,80.09,3,12.01,252.28,2019-03-05,18:26,Cash,240.27,4.7619,12.01,5.6
+294-22-2588,B,Mandalay,Normal,Male,Electronic accessories,18.68,5,4.67,98.07,2019-03-22,11:27,Cash,93.4,4.7619,4.67,5.2
+155-96-2612,C,Naypyitaw,Member,Male,Home and lifestyle,37.54,9,16.89,354.75,2019-02-21,16:10,Ewallet,337.86,4.7619,16.89,9.1
+296-34-9786,A,Yangon,Normal,Female,Electronic accessories,78.27,5,19.57,410.92,2019-03-06,17:25,Cash,391.35,4.7619,19.57,7.8
+355-19-8260,B,Mandalay,Member,Female,Sports and travel,62.57,1,3.13,65.7,2019-02-27,16:05,Credit card,62.57,4.7619,3.13,6.5
+195-40-3724,A,Yangon,Normal,Male,Electronic accessories,13.75,2,1.38,28.88,2019-02-13,12:19,Cash,27.5,4.7619,1.38,4.9
+268-58-1035,A,Yangon,Normal,Male,Health and beauty,19.31,2,1.93,40.55,2019-02-22,18:10,Cash,38.62,4.7619,1.93,9.6
+533-99-8973,B,Mandalay,Member,Female,Fashion accessories,62.3,5,15.58,327.08,2019-01-31,16:35,Ewallet,311.5,4.7619,15.58,4.1
+853-79-1998,C,Naypyitaw,Normal,Female,Food and beverages,96.27,5,24.07,505.42,2019-02-12,15:46,Cash,481.35,4.7619,24.07,4.5
+973-77-3579,C,Naypyitaw,Member,Female,Health and beauty,53.8,7,18.83,395.43,2019-02-13,14:56,Ewallet,376.6,4.7619,18.83,7.4
+169-96-4853,C,Naypyitaw,Normal,Female,Health and beauty,52.61,9,23.67,497.16,2019-01-24,20:19,Credit card,473.49,4.7619,23.67,7.1
+692-86-1651,A,Yangon,Member,Male,Sports and travel,49.5,3,7.43,155.93,2019-01-02,14:49,Credit card,148.5,4.7619,7.43,9.4
+423-43-4346,C,Naypyitaw,Normal,Female,Fashion accessories,22.62,4,4.52,95.0,2019-02-19,13:06,Ewallet,90.48,4.7619,4.52,8.0
+760-48-8491,C,Naypyitaw,Normal,Female,Food and beverages,35.31,3,5.3,111.23,2019-02-28,18:43,Credit card,105.93,4.7619,5.3,8.6
+202-19-9808,C,Naypyitaw,Member,Male,Food and beverages,19.7,7,6.9,144.8,2019-03-23,20:13,Cash,137.9,4.7619,6.9,4.2
+350-57-5669,A,Yangon,Member,Male,Home and lifestyle,59.94,6,17.98,377.62,2019-02-03,13:49,Credit card,359.64,4.7619,17.98,8.8
+726-93-9666,B,Mandalay,Member,Male,Health and beauty,38.54,3,5.78,121.4,2019-03-26,16:17,Ewallet,115.62,4.7619,5.78,7.1
+370-24-2753,A,Yangon,Member,Male,Fashion accessories,33.04,10,16.52,346.92,2019-03-25,11:09,Ewallet,330.4,4.7619,16.52,4.3
+451-36-5325,C,Naypyitaw,Normal,Male,Health and beauty,49.16,10,24.58,516.18,2019-03-30,11:53,Ewallet,491.6,4.7619,24.58,8.5
+749-64-5533,A,Yangon,Member,Female,Fashion accessories,90.17,3,13.53,284.04,2019-03-21,11:31,Ewallet,270.51,4.7619,13.53,5.9
+368-30-8239,C,Naypyitaw,Normal,Female,Food and beverages,79.48,4,15.9,333.82,2019-02-28,14:22,Credit card,317.92,4.7619,15.9,4.6
+658-14-7049,A,Yangon,Member,Male,Food and beverages,77.21,4,15.44,324.28,2019-01-24,10:56,Cash,308.84,4.7619,15.44,5.4
+915-15-6862,B,Mandalay,Member,Female,Sports and travel,21.05,1,1.05,22.1,2019-03-15,19:09,Cash,21.05,4.7619,1.05,5.1
+995-62-3532,C,Naypyitaw,Member,Female,Health and beauty,63.94,8,25.58,537.1,2019-03-19,10:11,Ewallet,511.52,4.7619,25.58,5.9
+125-32-6442,B,Mandalay,Normal,Female,Fashion accessories,79.97,4,15.99,335.87,2019-03-28,15:30,Credit card,319.88,4.7619,15.99,4.9
+491-14-8711,A,Yangon,Member,Female,Home and lifestyle,11.25,2,1.12,23.62,2019-01-21,13:07,Cash,22.5,4.7619,1.12,8.1
+412-39-4652,B,Mandalay,Member,Female,Electronic accessories,20.96,3,3.14,66.02,2019-02-15,20:41,Cash,62.88,4.7619,3.14,7.5
+891-45-6753,A,Yangon,Normal,Male,Health and beauty,27.98,9,12.59,264.41,2019-03-13,10:42,Ewallet,251.82,4.7619,12.59,8.4
+282-84-5349,B,Mandalay,Member,Female,Sports and travel,21.8,5,5.45,114.45,2019-01-12,16:55,Cash,109.0,4.7619,5.45,6.4
+905-50-8149,C,Naypyitaw,Member,Male,Health and beauty,37.09,2,3.71,77.89,2019-02-13,15:39,Ewallet,74.18,4.7619,3.71,9.7
+145-65-1027,B,Mandalay,Member,Male,Electronic accessories,35.78,10,17.89,375.69,2019-03-24,15:01,Credit card,357.8,4.7619,17.89,7.3
+738-50-3041,B,Mandalay,Normal,Male,Sports and travel,67.06,9,30.18,633.72,2019-01-10,17:08,Cash,603.54,4.7619,30.18,6.5
+813-47-3085,B,Mandalay,Member,Male,Sports and travel,96.96,2,9.7,203.62,2019-02-23,11:55,Cash,193.92,4.7619,9.7,8.8
+866-32-5930,C,Naypyitaw,Normal,Female,Fashion accessories,52.06,7,18.22,382.64,2019-03-11,19:01,Ewallet,364.42,4.7619,18.22,4.7
+904-84-6279,B,Mandalay,Normal,Male,Electronic accessories,84.65,3,12.7,266.65,2019-03-12,15:13,Ewallet,253.95,4.7619,12.7,7.2
+584-31-2389,C,Naypyitaw,Normal,Male,Food and beverages,64.54,10,32.27,677.67,2019-03-19,18:36,Ewallet,645.4,4.7619,32.27,6.5
+417-38-4262,C,Naypyitaw,Member,Female,Food and beverages,43.68,10,21.84,458.64,2019-02-07,11:39,Cash,436.8,4.7619,21.84,9.2
+970-19-8461,C,Naypyitaw,Normal,Female,Home and lifestyle,50.85,6,15.26,320.36,2019-01-23,12:14,Cash,305.1,4.7619,15.26,8.5
+509-41-3417,B,Mandalay,Member,Female,Home and lifestyle,83.49,10,41.75,876.65,2019-01-10,19:03,Ewallet,834.9,4.7619,41.75,7.6
+923-99-9486,A,Yangon,Normal,Female,Sports and travel,23.16,2,2.32,48.64,2019-03-15,13:18,Ewallet,46.32,4.7619,2.32,4.9
+236-69-9702,B,Mandalay,Normal,Male,Sports and travel,92.89,6,27.87,585.21,2019-01-15,11:17,Credit card,557.34,4.7619,27.87,4.9
+536-80-8305,C,Naypyitaw,Member,Male,Electronic accessories,20.39,6,6.12,128.46,2019-01-02,17:03,Ewallet,122.34,4.7619,6.12,5.0
+383-76-8939,C,Naypyitaw,Member,Male,Electronic accessories,14.8,5,3.7,77.7,2019-02-22,15:40,Credit card,74.0,4.7619,3.7,6.4
+340-44-6502,B,Mandalay,Normal,Female,Food and beverages,38.62,10,19.31,405.51,2019-02-14,18:52,Ewallet,386.2,4.7619,19.31,9.1
+810-29-4505,B,Mandalay,Member,Male,Electronic accessories,13.91,5,3.48,73.03,2019-01-17,19:14,Credit card,69.55,4.7619,3.48,5.5
+525-17-4388,B,Mandalay,Normal,Male,Health and beauty,61.41,10,30.7,644.8,2019-02-07,13:02,Credit card,614.1,4.7619,30.7,6.2
+120-83-7232,C,Naypyitaw,Normal,Female,Health and beauty,57.14,9,25.71,539.97,2019-01-10,11:50,Cash,514.26,4.7619,25.71,4.3
+973-63-9818,B,Mandalay,Member,Male,Fashion accessories,93.24,7,32.63,685.31,2019-01-09,19:50,Cash,652.68,4.7619,32.63,9.4
+129-59-6507,B,Mandalay,Normal,Female,Health and beauty,98.16,4,19.63,412.27,2019-03-13,16:46,Ewallet,392.64,4.7619,19.63,7.9
+646-13-7455,C,Naypyitaw,Member,Female,Sports and travel,80.11,8,32.04,672.92,2019-01-12,19:32,Ewallet,640.88,4.7619,32.04,7.1
+286-16-5262,B,Mandalay,Normal,Male,Fashion accessories,87.18,9,39.23,823.85,2019-02-11,18:23,Cash,784.62,4.7619,39.23,7.8
+879-58-5558,B,Mandalay,Normal,Male,Home and lifestyle,33.98,1,1.7,35.68,2019-01-13,14:28,Cash,33.98,4.7619,1.7,6.5
+867-79-1853,A,Yangon,Normal,Female,Sports and travel,30.93,4,6.19,129.91,2019-02-02,15:21,Credit card,123.72,4.7619,6.19,6.0
+872-13-5051,A,Yangon,Member,Female,Sports and travel,44.15,2,4.42,92.72,2019-03-03,12:17,Ewallet,88.3,4.7619,4.42,9.7
+584-95-2874,A,Yangon,Member,Male,Home and lifestyle,92.47,9,41.61,873.84,2019-02-12,18:19,Cash,832.23,4.7619,41.61,7.2
+720-87-2876,A,Yangon,Member,Male,Food and beverages,86.37,5,21.59,453.44,2019-02-28,12:48,Ewallet,431.85,4.7619,21.59,7.2
+689-96-7149,B,Mandalay,Normal,Female,Food and beverages,66.96,1,3.35,70.31,2019-01-26,11:44,Credit card,66.96,4.7619,3.35,5.2
+348-23-5941,C,Naypyitaw,Member,Female,Fashion accessories,72.53,6,21.76,456.94,2019-03-18,20:07,Cash,435.18,4.7619,21.76,7.7
+479-18-9289,C,Naypyitaw,Normal,Female,Health and beauty,18.56,7,6.5,136.42,2019-03-06,16:05,Cash,129.92,4.7619,6.5,9.6
+543-56-8532,A,Yangon,Member,Male,Food and beverages,22.37,10,11.19,234.89,2019-03-27,11:48,Credit card,223.7,4.7619,11.19,7.6
+376-88-9817,C,Naypyitaw,Normal,Male,Electronic accessories,80.44,10,40.22,844.62,2019-03-12,20:56,Credit card,804.4,4.7619,40.22,5.5
+374-51-5022,C,Naypyitaw,Member,Male,Health and beauty,63.11,1,3.16,66.27,2019-01-09,15:36,Ewallet,63.11,4.7619,3.16,5.0
+683-88-7209,B,Mandalay,Normal,Female,Electronic accessories,60.85,1,3.04,63.89,2019-02-20,15:27,Cash,60.85,4.7619,3.04,7.1
+599-37-6813,A,Yangon,Normal,Male,Fashion accessories,78.75,10,39.38,826.88,2019-03-13,15:29,Credit card,787.5,4.7619,39.38,7.6
+382-81-1166,C,Naypyitaw,Member,Female,Fashion accessories,93.81,9,42.21,886.5,2019-01-11,18:07,Cash,844.29,4.7619,42.21,4.5
+668-40-8800,B,Mandalay,Normal,Male,Home and lifestyle,69.21,8,27.68,581.36,2019-02-07,20:46,Ewallet,553.68,4.7619,27.68,8.0
+326-61-4986,B,Mandalay,Normal,Male,Electronic accessories,40.03,8,16.01,336.25,2019-03-21,18:45,Credit card,320.24,4.7619,16.01,5.6
+535-80-6419,B,Mandalay,Normal,Male,Fashion accessories,42.78,6,12.83,269.51,2019-01-28,13:09,Cash,256.68,4.7619,12.83,4.9
+223-34-6169,A,Yangon,Member,Female,Fashion accessories,94.25,6,28.28,593.78,2019-02-08,18:22,Credit card,565.5,4.7619,28.28,8.4
+383-85-9595,B,Mandalay,Normal,Female,Home and lifestyle,59.77,10,29.89,627.59,2019-03-25,13:46,Cash,597.7,4.7619,29.89,6.9
+469-32-5952,A,Yangon,Member,Female,Fashion accessories,43.87,7,15.35,322.44,2019-03-29,10:43,Ewallet,307.09,4.7619,15.35,9.7
+399-99-3068,C,Naypyitaw,Normal,Female,Health and beauty,20.66,3,3.1,65.08,2019-03-17,19:38,Credit card,61.98,4.7619,3.1,4.7
+580-71-8216,B,Mandalay,Normal,Female,Health and beauty,62.94,1,3.15,66.09,2019-03-03,15:00,Cash,62.94,4.7619,3.15,6.7
+216-18-7565,B,Mandalay,Normal,Female,Sports and travel,84.29,5,21.07,442.52,2019-01-27,20:27,Credit card,421.45,4.7619,21.07,6.7
+255-29-5978,A,Yangon,Member,Female,Food and beverages,37.17,6,11.15,234.17,2019-03-23,18:46,Cash,223.02,4.7619,11.15,4.7
+710-89-4697,C,Naypyitaw,Normal,Male,Health and beauty,99.73,1,4.99,104.72,2019-03-20,17:17,Cash,99.73,4.7619,4.99,9.0
+539-49-1986,C,Naypyitaw,Member,Female,Sports and travel,19.58,7,6.85,143.91,2019-03-30,10:39,Cash,137.06,4.7619,6.85,7.9
+183-30-4929,C,Naypyitaw,Member,Female,Food and beverages,18.14,7,6.35,133.33,2019-03-21,19:01,Cash,126.98,4.7619,6.35,5.4
+805-86-8699,B,Mandalay,Normal,Female,Fashion accessories,22.87,9,10.29,216.12,2019-03-11,18:11,Credit card,205.83,4.7619,10.29,9.5
+819-68-2166,B,Mandalay,Member,Male,Home and lifestyle,69.06,10,34.53,725.13,2019-01-04,10:00,Credit card,690.6,4.7619,34.53,4.3
+777-35-7965,C,Naypyitaw,Member,Female,Sports and travel,64.53,10,32.27,677.57,2019-03-13,20:14,Cash,645.3,4.7619,32.27,9.1
+173-17-3718,A,Yangon,Normal,Male,Electronic accessories,15.15,7,5.3,111.35,2019-03-13,20:55,Cash,106.05,4.7619,5.3,8.6
+411-99-7594,C,Naypyitaw,Normal,Male,Electronic accessories,72.83,9,32.77,688.24,2019-03-16,14:02,Credit card,655.47,4.7619,32.77,5.2
+542-51-5102,A,Yangon,Member,Female,Fashion accessories,21.24,7,7.43,156.11,2019-02-14,15:44,Credit card,148.68,4.7619,7.43,7.8
+701-12-5415,C,Naypyitaw,Member,Female,Electronic accessories,86.6,5,21.65,454.65,2019-01-14,18:44,Credit card,433.0,4.7619,21.65,5.2
+384-33-8141,B,Mandalay,Normal,Female,Electronic accessories,34.37,1,1.72,36.09,2019-03-05,15:58,Cash,34.37,4.7619,1.72,7.7
+428-95-2713,B,Mandalay,Member,Male,Electronic accessories,14.91,1,0.75,15.66,2019-02-24,10:02,Cash,14.91,4.7619,0.75,9.3
+778-61-1601,B,Mandalay,Normal,Female,Fashion accessories,73.86,5,18.46,387.76,2019-01-16,14:05,Cash,369.3,4.7619,18.46,5.1
+891-61-9431,A,Yangon,Member,Male,Electronic accessories,98.2,6,29.46,618.66,2019-02-10,15:47,Ewallet,589.2,4.7619,29.46,7.8
+470-89-9167,C,Naypyitaw,Normal,Female,Fashion accessories,61.52,5,15.38,322.98,2019-01-13,12:56,Credit card,307.6,4.7619,15.38,5.8
+394-66-8941,A,Yangon,Member,Female,Health and beauty,62.02,6,18.61,390.73,2019-03-04,12:38,Credit card,372.12,4.7619,18.61,9.6
+826-30-6091,A,Yangon,Member,Male,Food and beverages,23.36,5,5.84,122.64,2019-02-15,17:24,Ewallet,116.8,4.7619,5.84,6.8
+220-92-3522,B,Mandalay,Normal,Male,Electronic accessories,20.73,10,10.37,217.67,2019-01-12,20:16,Cash,207.3,4.7619,10.37,5.8
+954-71-8736,B,Mandalay,Member,Male,Sports and travel,48.51,8,19.4,407.48,2019-02-24,14:38,Cash,388.08,4.7619,19.4,6.5
+713-75-3236,A,Yangon,Member,Male,Home and lifestyle,46.79,9,21.06,442.17,2019-01-20,20:35,Cash,421.11,4.7619,21.06,5.9
+906-74-5377,B,Mandalay,Member,Male,Home and lifestyle,13.25,3,1.99,41.74,2019-02-07,15:28,Credit card,39.75,4.7619,1.99,5.4
+775-72-3434,C,Naypyitaw,Normal,Male,Fashion accessories,61.52,4,12.3,258.38,2019-02-20,16:42,Credit card,246.08,4.7619,12.3,7.9
+486-68-6272,C,Naypyitaw,Member,Female,Sports and travel,68.72,7,24.05,505.09,2019-01-29,12:47,Ewallet,481.04,4.7619,24.05,7.3
+144-50-8749,B,Mandalay,Normal,Male,Health and beauty,48.83,6,14.65,307.63,2019-02-25,15:21,Credit card,292.98,4.7619,14.65,7.1
+607-14-3068,A,Yangon,Normal,Female,Health and beauty,76.3,6,22.89,480.69,2019-03-20,11:55,Cash,457.8,4.7619,22.89,7.0
+638-68-1251,A,Yangon,Member,Male,Health and beauty,56.82,3,8.52,178.98,2019-03-13,12:18,Ewallet,170.46,4.7619,8.52,9.0
+580-43-6546,A,Yangon,Normal,Female,Health and beauty,54.47,1,2.72,57.19,2019-01-11,10:04,Credit card,54.47,4.7619,2.72,9.1
+489-50-8994,C,Naypyitaw,Member,Female,Fashion accessories,15.0,1,0.75,15.75,2019-01-25,16:20,Credit card,15.0,4.7619,0.75,5.0
+332-21-8110,B,Mandalay,Member,Female,Electronic accessories,38.25,1,1.91,40.16,2019-03-08,19:00,Credit card,38.25,4.7619,1.91,9.0
+129-15-6314,B,Mandalay,Member,Male,Electronic accessories,87.09,5,21.77,457.22,2019-02-03,17:09,Cash,435.45,4.7619,21.77,7.6
+350-77-7751,A,Yangon,Member,Female,Food and beverages,20.77,6,6.23,130.85,2019-02-02,15:57,Credit card,124.62,4.7619,6.23,10.0
+734-97-4945,B,Mandalay,Normal,Female,Fashion accessories,79.49,5,19.87,417.32,2019-01-28,18:41,Credit card,397.45,4.7619,19.87,8.2
+570-42-1153,B,Mandalay,Normal,Male,Sports and travel,44.91,10,22.45,471.55,2019-02-27,13:00,Ewallet,449.1,4.7619,22.45,5.3
+552-54-5901,A,Yangon,Normal,Male,Electronic accessories,57.26,5,14.32,300.62,2019-01-15,17:09,Cash,286.3,4.7619,14.32,9.0
+493-71-2747,A,Yangon,Member,Male,Sports and travel,99.02,10,49.51,1039.71,2019-02-19,12:50,Credit card,990.2,4.7619,49.51,9.9
+816-47-1359,B,Mandalay,Normal,Male,Food and beverages,22.74,6,6.82,143.26,2019-02-09,19:23,Credit card,136.44,4.7619,6.82,4.5
+150-87-9138,C,Naypyitaw,Normal,Female,Sports and travel,77.98,1,3.9,81.88,2019-02-08,15:28,Cash,77.98,4.7619,3.9,4.9
+751-34-5106,A,Yangon,Member,Female,Health and beauty,26.28,3,3.94,82.78,2019-03-22,20:02,Credit card,78.84,4.7619,3.94,5.4
+416-66-1546,A,Yangon,Normal,Female,Food and beverages,36.29,2,3.63,76.21,2019-02-13,20:35,Cash,72.58,4.7619,3.63,7.0
+865-63-3877,B,Mandalay,Member,Female,Home and lifestyle,17.57,3,2.64,55.35,2019-01-22,19:50,Cash,52.71,4.7619,2.64,7.8
+613-44-3695,C,Naypyitaw,Normal,Male,Health and beauty,68.42,5,17.11,359.21,2019-03-01,18:45,Cash,342.1,4.7619,17.11,4.3
+991-53-2886,C,Naypyitaw,Normal,Female,Food and beverages,42.99,8,17.2,361.12,2019-02-18,19:20,Ewallet,343.92,4.7619,17.2,9.1
+841-96-7511,C,Naypyitaw,Normal,Female,Home and lifestyle,53.43,6,16.03,336.61,2019-03-10,17:51,Ewallet,320.58,4.7619,16.03,7.0
+649-25-8451,B,Mandalay,Normal,Male,Sports and travel,91.86,4,18.37,385.81,2019-02-22,11:51,Credit card,367.44,4.7619,18.37,6.0
+210-96-4830,B,Mandalay,Normal,Female,Sports and travel,54.89,9,24.7,518.71,2019-02-17,15:06,Credit card,494.01,4.7619,24.7,6.4
+724-38-2035,B,Mandalay,Normal,Male,Sports and travel,92.56,7,32.4,680.32,2019-02-26,14:10,Ewallet,647.92,4.7619,32.4,6.0
+146-14-5986,A,Yangon,Normal,Female,Food and beverages,27.24,3,4.09,85.81,2019-01-03,16:55,Credit card,81.72,4.7619,4.09,6.7
+497-68-7078,A,Yangon,Normal,Female,Health and beauty,37.68,2,3.77,79.13,2019-02-23,16:00,Credit card,75.36,4.7619,3.77,5.7
+953-72-7686,A,Yangon,Normal,Female,Home and lifestyle,73.27,6,21.98,461.6,2019-02-26,17:58,Ewallet,439.62,4.7619,21.98,7.7
+555-40-6942,B,Mandalay,Member,Male,Sports and travel,52.98,10,26.49,556.29,2019-03-09,17:54,Credit card,529.8,4.7619,26.49,8.3
+162-60-5520,B,Mandalay,Member,Female,Health and beauty,96.69,7,33.84,710.67,2019-03-11,15:52,Cash,676.83,4.7619,33.84,4.7
+778-37-1349,A,Yangon,Member,Male,Fashion accessories,75.92,9,34.16,717.44,2019-02-09,17:33,Ewallet,683.28,4.7619,34.16,7.9
+310-18-4394,C,Naypyitaw,Member,Female,Fashion accessories,97.28,2,9.73,204.29,2019-03-29,11:17,Ewallet,194.56,4.7619,9.73,8.4
+102-45-3370,C,Naypyitaw,Member,Male,Home and lifestyle,77.5,7,27.12,569.62,2019-01-31,10:07,Ewallet,542.5,4.7619,27.12,4.2
+987-13-3159,C,Naypyitaw,Member,Male,Home and lifestyle,79.96,10,39.98,839.58,2019-02-13,19:59,Ewallet,799.6,4.7619,39.98,6.8
+431-12-3854,C,Naypyitaw,Normal,Female,Food and beverages,98.01,3,14.7,308.73,2019-02-06,10:47,Cash,294.03,4.7619,14.7,4.5
+216-18-8802,C,Naypyitaw,Normal,Male,Electronic accessories,59.99,6,18.0,377.94,2019-03-13,12:55,Ewallet,359.94,4.7619,18.0,8.9
+615-38-1710,B,Mandalay,Normal,Male,Sports and travel,13.33,1,0.67,14.0,2019-02-03,20:02,Ewallet,13.33,4.7619,0.67,4.7
+590-61-7984,A,Yangon,Member,Male,Home and lifestyle,70.78,8,28.31,594.55,2019-03-05,17:46,Cash,566.24,4.7619,28.31,9.2
+182-51-3430,A,Yangon,Member,Female,Fashion accessories,76.55,4,15.31,321.51,2019-03-13,14:02,Credit card,306.2,4.7619,15.31,5.4
+661-51-7240,C,Naypyitaw,Normal,Male,Electronic accessories,65.97,3,9.9,207.81,2019-03-18,14:00,Cash,197.91,4.7619,9.9,7.1
+912-99-2874,A,Yangon,Member,Male,Electronic accessories,70.96,6,21.29,447.05,2019-01-03,18:24,Ewallet,425.76,4.7619,21.29,9.4
+447-68-7532,B,Mandalay,Normal,Female,Fashion accessories,70.45,3,10.57,221.92,2019-01-22,14:51,Cash,211.35,4.7619,10.57,6.1
+361-57-3500,C,Naypyitaw,Normal,Female,Food and beverages,86.8,10,43.4,911.4,2019-01-27,17:35,Ewallet,868.0,4.7619,43.4,6.4
+542-22-7105,A,Yangon,Member,Female,Sports and travel,34.73,6,10.42,218.8,2019-03-20,19:11,Credit card,208.38,4.7619,10.42,4.5
+437-95-3002,C,Naypyitaw,Normal,Male,Health and beauty,40.77,5,10.19,214.04,2019-03-05,14:48,Cash,203.85,4.7619,10.19,10.0
+152-46-6119,C,Naypyitaw,Normal,Female,Sports and travel,36.67,8,14.67,308.03,2019-02-06,15:08,Ewallet,293.36,4.7619,14.67,7.4
+772-71-4674,A,Yangon,Member,Male,Health and beauty,99.78,9,44.9,942.92,2019-03-04,18:35,Cash,898.02,4.7619,44.9,6.4
+880-45-4705,A,Yangon,Normal,Female,Sports and travel,92.38,3,13.86,291.0,2019-02-14,13:08,Credit card,277.14,4.7619,13.86,6.2
+373-13-3955,C,Naypyitaw,Normal,Male,Health and beauty,16.05,4,3.21,67.41,2019-01-18,16:01,Cash,64.2,4.7619,3.21,6.7
+285-28-7566,A,Yangon,Member,Female,Home and lifestyle,67.11,9,30.2,634.19,2019-01-31,14:25,Ewallet,603.99,4.7619,30.2,9.8
+864-77-4524,A,Yangon,Normal,Male,Electronic accessories,77.68,6,23.3,489.38,2019-02-18,20:17,Ewallet,466.08,4.7619,23.3,9.4
+419-51-2391,B,Mandalay,Member,Female,Food and beverages,31.16,6,9.35,196.31,2019-01-29,19:54,Credit card,186.96,4.7619,9.35,7.2
+790-20-5458,A,Yangon,Normal,Male,Electronic accessories,76.81,3,11.52,241.95,2019-02-22,16:39,Cash,230.43,4.7619,11.52,5.8
+379-37-9394,B,Mandalay,Member,Male,Electronic accessories,31.72,3,4.76,99.92,2019-01-29,11:09,Cash,95.16,4.7619,4.76,9.2
+794-85-8972,C,Naypyitaw,Normal,Female,Fashion accessories,35.49,1,1.77,37.26,2019-02-19,12:47,Credit card,35.49,4.7619,1.77,8.7
+107-36-5938,A,Yangon,Member,Female,Home and lifestyle,49.45,9,22.25,467.3,2019-02-12,20:59,Cash,445.05,4.7619,22.25,8.0
+222-10-9149,B,Mandalay,Normal,Female,Food and beverages,83.32,7,29.16,612.4,2019-03-22,12:47,Credit card,583.24,4.7619,29.16,5.1
+335-74-6802,C,Naypyitaw,Member,Male,Health and beauty,60.6,4,12.12,254.52,2019-01-10,14:39,Ewallet,242.4,4.7619,12.12,9.7
+119-68-2275,B,Mandalay,Normal,Male,Sports and travel,56.15,10,28.08,589.58,2019-02-08,11:02,Credit card,561.5,4.7619,28.08,9.8
+527-47-2887,C,Naypyitaw,Normal,Female,Health and beauty,19.27,3,2.89,60.7,2019-01-04,10:14,Ewallet,57.81,4.7619,2.89,4.4
+571-98-6928,C,Naypyitaw,Member,Male,Health and beauty,50.96,3,7.64,160.52,2019-02-15,18:18,Ewallet,152.88,4.7619,7.64,4.3
+703-61-9584,B,Mandalay,Member,Male,Health and beauty,20.04,7,7.01,147.29,2019-02-04,18:03,Credit card,140.28,4.7619,7.01,8.2
+326-52-3754,B,Mandalay,Member,Female,Sports and travel,28.63,10,14.32,300.62,2019-01-27,15:23,Ewallet,286.3,4.7619,14.32,6.5
+459-92-3419,B,Mandalay,Member,Female,Food and beverages,10.15,3,1.52,31.97,2019-01-10,14:51,Ewallet,30.45,4.7619,1.52,4.0
+716-29-2234,A,Yangon,Member,Male,Electronic accessories,55.74,3,8.36,175.58,2019-02-13,10:19,Credit card,167.22,4.7619,8.36,6.6
+559-97-6295,C,Naypyitaw,Normal,Female,Electronic accessories,80.25,5,20.06,421.31,2019-03-16,15:15,Cash,401.25,4.7619,20.06,5.9
+746-48-5500,B,Mandalay,Member,Male,Electronic accessories,31.82,10,15.91,334.11,2019-02-12,19:40,Cash,318.2,4.7619,15.91,5.4
+562-14-1932,B,Mandalay,Normal,Male,Food and beverages,39.77,3,5.97,125.28,2019-03-24,15:02,Ewallet,119.31,4.7619,5.97,6.8
+708-74-7299,C,Naypyitaw,Normal,Female,Electronic accessories,74.04,2,7.4,155.48,2019-01-14,16:02,Credit card,148.08,4.7619,7.4,4.8
+292-51-8792,C,Naypyitaw,Member,Female,Electronic accessories,92.69,1,4.63,97.32,2019-01-01,20:11,Cash,92.69,4.7619,4.63,4.2
+186-74-3827,C,Naypyitaw,Member,Female,Home and lifestyle,19.96,8,7.98,167.66,2019-02-25,15:14,Cash,159.68,4.7619,7.98,7.4
+635-88-3600,C,Naypyitaw,Normal,Male,Health and beauty,63.12,7,22.09,463.93,2019-03-17,15:00,Cash,441.84,4.7619,22.09,9.1
+893-53-1857,B,Mandalay,Normal,Female,Fashion accessories,65.72,5,16.43,345.03,2019-01-15,19:46,Credit card,328.6,4.7619,16.43,9.1
+495-46-5128,C,Naypyitaw,Member,Male,Food and beverages,32.88,3,4.93,103.57,2019-03-23,16:27,Credit card,98.64,4.7619,4.93,7.6
+458-49-7421,A,Yangon,Member,Female,Fashion accessories,98.62,1,4.93,103.55,2019-02-02,18:48,Cash,98.62,4.7619,4.93,5.9
+910-52-3093,C,Naypyitaw,Member,Male,Electronic accessories,81.93,2,8.19,172.05,2019-02-23,13:12,Ewallet,163.86,4.7619,8.19,6.5
+416-33-4509,B,Mandalay,Normal,Male,Fashion accessories,38.59,9,17.37,364.68,2019-01-07,19:01,Ewallet,347.31,4.7619,17.37,6.1
+179-47-2657,A,Yangon,Member,Male,Health and beauty,11.71,8,4.68,98.36,2019-01-15,17:43,Credit card,93.68,4.7619,4.68,8.2
+711-58-3527,A,Yangon,Member,Female,Home and lifestyle,76.47,9,34.41,722.64,2019-01-29,11:53,Credit card,688.23,4.7619,34.41,7.6
+838-66-1715,A,Yangon,Normal,Male,Sports and travel,21.34,8,8.54,179.26,2019-01-13,17:41,Ewallet,170.72,4.7619,8.54,5.0
+725-46-8355,B,Mandalay,Member,Female,Fashion accessories,55.66,2,5.57,116.89,2019-03-30,12:00,Cash,111.32,4.7619,5.57,4.1
+476-96-8218,A,Yangon,Normal,Male,Home and lifestyle,99.38,6,29.81,626.09,2019-02-22,14:07,Credit card,596.28,4.7619,29.81,9.4
+528-30-4271,C,Naypyitaw,Member,Male,Food and beverages,89.23,5,22.31,468.46,2019-02-17,11:37,Cash,446.15,4.7619,22.31,5.6
+667-23-9452,B,Mandalay,Member,Male,Food and beverages,14.55,5,3.64,76.39,2019-02-22,11:17,Ewallet,72.75,4.7619,3.64,8.0
+560-75-3414,B,Mandalay,Normal,Female,Health and beauty,85.26,2,8.53,179.05,2019-01-02,10:35,Ewallet,170.52,4.7619,8.53,5.4
+457-13-7797,B,Mandalay,Member,Male,Electronic accessories,88.65,9,39.89,837.74,2019-01-23,16:36,Ewallet,797.85,4.7619,39.89,7.3
+183-57-4678,B,Mandalay,Member,Male,Health and beauty,45.65,8,18.26,383.46,2019-03-02,15:43,Credit card,365.2,4.7619,18.26,7.4
+443-28-3254,C,Naypyitaw,Member,Male,Health and beauty,78.26,8,31.3,657.38,2019-03-29,11:25,Cash,626.08,4.7619,31.3,7.1
+951-27-8685,C,Naypyitaw,Normal,Female,Health and beauty,11.12,1,0.56,11.68,2019-03-12,13:31,Ewallet,11.12,4.7619,0.56,6.4
+320-29-9991,B,Mandalay,Normal,Female,Home and lifestyle,18.47,8,7.39,155.15,2019-03-21,17:23,Ewallet,147.76,4.7619,7.39,8.1
+224-16-4906,B,Mandalay,Normal,Male,Food and beverages,23.44,4,4.69,98.45,2019-03-27,12:10,Cash,93.76,4.7619,4.69,5.2
+648-12-9443,C,Naypyitaw,Member,Female,Fashion accessories,87.31,10,43.66,916.76,2019-03-23,12:12,Ewallet,873.1,4.7619,43.66,6.8
+461-40-7825,C,Naypyitaw,Member,Female,Sports and travel,76.01,7,26.6,558.67,2019-03-20,17:22,Cash,532.07,4.7619,26.6,7.1
+638-79-9312,A,Yangon,Member,Male,Health and beauty,76.75,7,26.86,564.11,2019-03-07,15:46,Ewallet,537.25,4.7619,26.86,7.4
+496-57-5155,C,Naypyitaw,Member,Male,Home and lifestyle,19.42,8,7.77,163.13,2019-03-22,17:51,Cash,155.36,4.7619,7.77,8.8
+850-94-2698,A,Yangon,Normal,Female,Food and beverages,18.99,1,0.95,19.94,2019-01-19,14:44,Credit card,18.99,4.7619,0.95,4.1
+933-92-3868,B,Mandalay,Normal,Male,Sports and travel,98.13,10,49.06,1030.36,2019-02-03,18:43,Ewallet,981.3,4.7619,49.06,9.3
+833-68-1605,A,Yangon,Normal,Female,Food and beverages,45.52,7,15.93,334.57,2019-01-29,13:36,Ewallet,318.64,4.7619,15.93,7.5
+423-49-9444,A,Yangon,Normal,Male,Fashion accessories,46.82,1,2.34,49.16,2019-02-23,16:56,Credit card,46.82,4.7619,2.34,6.8
+392-55-1783,A,Yangon,Normal,Male,Food and beverages,27.71,4,5.54,116.38,2019-02-03,13:23,Cash,110.84,4.7619,5.54,4.8
+509-66-7334,B,Mandalay,Normal,Female,Electronic accessories,24.66,4,4.93,103.57,2019-03-02,10:20,Cash,98.64,4.7619,4.93,9.7
+916-76-5369,B,Mandalay,Member,Male,Food and beverages,31.92,2,3.19,67.03,2019-01-09,15:45,Credit card,63.84,4.7619,3.19,9.3
+658-47-6262,A,Yangon,Member,Female,Fashion accessories,35.03,5,8.76,183.91,2019-01-18,20:11,Cash,175.15,4.7619,8.76,7.1
+556-87-7981,B,Mandalay,Member,Male,Electronic accessories,52.16,5,13.04,273.84,2019-01-24,11:02,Ewallet,260.8,4.7619,13.04,6.9
+990-55-8126,C,Naypyitaw,Normal,Female,Food and beverages,96.34,3,14.45,303.47,2019-02-28,17:29,Credit card,289.02,4.7619,14.45,4.7
+472-75-3621,B,Mandalay,Member,Female,Health and beauty,32.72,2,3.27,68.71,2019-01-27,13:45,Credit card,65.44,4.7619,3.27,9.3
+135-26-2101,B,Mandalay,Member,Male,Electronic accessories,91.15,2,9.12,191.42,2019-03-29,16:58,Credit card,182.3,4.7619,9.12,9.7
+719-29-8371,A,Yangon,Normal,Male,Electronic accessories,16.46,5,4.12,86.42,2019-01-13,20:18,Ewallet,82.3,4.7619,4.12,7.3
+240-77-7012,C,Naypyitaw,Normal,Male,Sports and travel,18.73,9,8.43,177.0,2019-03-17,18:37,Ewallet,168.57,4.7619,8.43,7.3
+126-33-9176,A,Yangon,Normal,Female,Fashion accessories,24.88,1,1.24,26.12,2019-01-23,14:09,Cash,24.88,4.7619,1.24,9.1
+556-37-5678,C,Naypyitaw,Normal,Female,Food and beverages,62.58,6,18.77,394.25,2019-03-07,18:17,Ewallet,375.48,4.7619,18.77,6.2
+276-66-2438,B,Mandalay,Normal,Male,Home and lifestyle,46.44,2,4.64,97.52,2019-03-09,10:46,Credit card,92.88,4.7619,4.64,5.2
+397-48-3580,C,Naypyitaw,Member,Male,Electronic accessories,94.74,5,23.69,497.39,2019-01-11,12:53,Ewallet,473.7,4.7619,23.69,4.6
+911-27-4878,A,Yangon,Normal,Female,Electronic accessories,33.81,2,3.38,71.0,2019-03-17,16:10,Credit card,67.62,4.7619,3.38,6.5
+578-80-3126,B,Mandalay,Member,Female,Fashion accessories,50.49,2,5.05,106.03,2019-01-22,19:42,Credit card,100.98,4.7619,5.05,9.1
+590-77-7730,C,Naypyitaw,Normal,Female,Food and beverages,88.71,8,35.48,745.16,2019-01-31,15:31,Cash,709.68,4.7619,35.48,5.5
+175-67-8632,C,Naypyitaw,Normal,Female,Health and beauty,32.03,3,4.8,100.89,2019-01-15,10:56,Credit card,96.09,4.7619,4.8,9.3
+701-33-3114,C,Naypyitaw,Normal,Female,Home and lifestyle,79.96,4,15.99,335.83,2019-02-16,13:29,Credit card,319.84,4.7619,15.99,7.2
+411-31-3653,A,Yangon,Normal,Female,Fashion accessories,58.29,9,26.23,550.84,2019-02-08,13:07,Credit card,524.61,4.7619,26.23,4.8
+966-20-5105,B,Mandalay,Member,Male,Food and beverages,95.7,1,4.79,100.49,2019-02-12,19:57,Cash,95.7,4.7619,4.79,5.0
+646-21-9234,C,Naypyitaw,Member,Female,Food and beverages,59.9,10,29.95,628.95,2019-01-19,11:15,Credit card,599.0,4.7619,29.95,4.2
+719-53-1674,C,Naypyitaw,Member,Female,Food and beverages,20.71,2,2.07,43.49,2019-03-23,10:19,Credit card,41.42,4.7619,2.07,7.6
+371-93-4453,C,Naypyitaw,Normal,Female,Electronic accessories,51.85,10,25.93,544.43,2019-02-05,15:31,Credit card,518.5,4.7619,25.93,5.1
+396-92-5949,C,Naypyitaw,Normal,Female,Home and lifestyle,98.97,2,9.9,207.84,2019-03-14,18:44,Credit card,197.94,4.7619,9.9,6.8
+404-68-2195,B,Mandalay,Member,Female,Electronic accessories,23.76,9,10.69,224.53,2019-03-23,17:20,Cash,213.84,4.7619,10.69,4.3
+308-53-3353,B,Mandalay,Normal,Male,Home and lifestyle,40.82,1,2.04,42.86,2019-03-12,17:37,Cash,40.82,4.7619,2.04,8.5
+233-57-9437,B,Mandalay,Member,Male,Fashion accessories,81.43,9,36.64,769.51,2019-01-19,12:55,Ewallet,732.87,4.7619,36.64,6.6
+560-41-3308,B,Mandalay,Member,Female,Fashion accessories,67.51,8,27.0,567.08,2019-01-01,16:59,Cash,540.08,4.7619,27.0,5.7
+528-41-3616,C,Naypyitaw,Normal,Male,Fashion accessories,15.59,4,3.12,65.48,2019-02-10,18:07,Ewallet,62.36,4.7619,3.12,4.9
+627-69-9171,B,Mandalay,Normal,Male,Food and beverages,66.91,5,16.73,351.28,2019-02-04,11:55,Cash,334.55,4.7619,16.73,5.9
+568-40-4524,C,Naypyitaw,Normal,Female,Food and beverages,75.36,8,30.14,633.02,2019-02-11,13:39,Cash,602.88,4.7619,30.14,7.6
+963-93-8710,C,Naypyitaw,Normal,Female,Health and beauty,52.55,7,18.39,386.24,2019-03-26,15:20,Cash,367.85,4.7619,18.39,5.1
+370-56-7606,A,Yangon,Normal,Female,Electronic accessories,71.03,10,35.52,745.82,2019-03-17,16:02,Credit card,710.3,4.7619,35.52,6.7
+299-56-5728,C,Naypyitaw,Member,Male,Electronic accessories,90.32,8,36.13,758.69,2019-03-08,13:59,Credit card,722.56,4.7619,36.13,7.2
+945-89-2946,B,Mandalay,Member,Female,Electronic accessories,69.4,2,6.94,145.74,2019-01-27,13:56,Cash,138.8,4.7619,6.94,6.2
+474-28-4261,C,Naypyitaw,Normal,Female,Food and beverages,76.47,4,15.29,321.17,2019-02-05,19:33,Ewallet,305.88,4.7619,15.29,8.3
+441-70-9508,C,Naypyitaw,Normal,Female,Sports and travel,55.8,8,22.32,468.72,2019-03-22,13:25,Credit card,446.4,4.7619,22.32,7.9
+435-88-6218,A,Yangon,Member,Male,Health and beauty,40.81,7,14.28,299.95,2019-02-06,15:26,Credit card,285.67,4.7619,14.28,4.8
+707-53-9311,B,Mandalay,Normal,Male,Electronic accessories,18.26,4,3.65,76.69,2019-03-01,11:39,Ewallet,73.04,4.7619,3.65,8.0
+439-96-2795,B,Mandalay,Normal,Male,Home and lifestyle,11.78,9,5.3,111.32,2019-01-30,18:11,Credit card,106.02,4.7619,5.3,8.7
+744-13-8775,C,Naypyitaw,Normal,Female,Home and lifestyle,87.46,8,34.98,734.66,2019-01-22,20:40,Credit card,699.68,4.7619,34.98,4.8
+274-77-7229,B,Mandalay,Member,Female,Food and beverages,34.76,8,13.9,291.98,2019-01-13,13:17,Credit card,278.08,4.7619,13.9,8.0
+295-12-8225,A,Yangon,Normal,Male,Food and beverages,91.93,8,36.77,772.21,2019-01-19,20:32,Credit card,735.44,4.7619,36.77,8.2
+520-74-8726,A,Yangon,Member,Female,Electronic accessories,95.76,6,28.73,603.29,2019-02-24,18:15,Credit card,574.56,4.7619,28.73,7.8
+778-71-9609,B,Mandalay,Normal,Male,Health and beauty,38.84,8,15.54,326.26,2019-03-28,15:23,Cash,310.72,4.7619,15.54,8.1
+450-79-6804,C,Naypyitaw,Normal,Male,Fashion accessories,12.09,6,3.63,76.17,2019-02-05,17:52,Ewallet,72.54,4.7619,3.63,7.7
+671-48-4684,B,Mandalay,Normal,Male,Home and lifestyle,49.95,2,5.0,104.9,2019-03-25,19:51,Credit card,99.9,4.7619,5.0,5.9
+600-50-8861,C,Naypyitaw,Normal,Male,Fashion accessories,59.01,8,23.6,495.68,2019-02-13,14:37,Credit card,472.08,4.7619,23.6,6.0
+656-58-7464,C,Naypyitaw,Normal,Female,Fashion accessories,31.98,5,8.0,167.9,2019-03-23,20:55,Cash,159.9,4.7619,8.0,9.1
+180-54-8247,C,Naypyitaw,Normal,Male,Fashion accessories,98.04,1,4.9,102.94,2019-03-08,20:45,Credit card,98.04,4.7619,4.9,8.6
+675-99-5450,B,Mandalay,Member,Female,Sports and travel,53.25,7,18.64,391.39,2019-02-10,17:14,Credit card,372.75,4.7619,18.64,7.9
+348-16-9700,A,Yangon,Member,Female,Food and beverages,36.04,4,7.21,151.37,2019-01-23,15:35,Cash,144.16,4.7619,7.21,6.5
+834-70-2647,B,Mandalay,Member,Female,Health and beauty,29.7,7,10.4,218.3,2019-03-14,13:51,Ewallet,207.9,4.7619,10.4,5.0
+768-70-8822,B,Mandalay,Member,Male,Fashion accessories,10.68,1,0.53,11.21,2019-01-30,14:47,Credit card,10.68,4.7619,0.53,9.0
+887-21-4804,A,Yangon,Member,Female,Electronic accessories,22.45,7,7.86,165.01,2019-03-10,16:06,Ewallet,157.15,4.7619,7.86,6.3
+956-60-9116,A,Yangon,Member,Male,Health and beauty,99.87,3,14.98,314.59,2019-01-18,20:09,Ewallet,299.61,4.7619,14.98,6.5
+681-87-2758,B,Mandalay,Normal,Male,Electronic accessories,65.77,9,29.6,621.53,2019-03-25,13:58,Credit card,591.93,4.7619,29.6,4.4
+636-73-3198,C,Naypyitaw,Normal,Male,Fashion accessories,22.42,6,6.73,141.25,2019-03-12,12:16,Ewallet,134.52,4.7619,6.73,9.3
+266-68-5215,B,Mandalay,Member,Female,Home and lifestyle,69.71,5,17.43,365.98,2019-01-10,17:49,Cash,348.55,4.7619,17.43,5.1
+790-34-3875,C,Naypyitaw,Normal,Male,Electronic accessories,48.11,6,14.43,303.09,2019-02-19,12:30,Ewallet,288.66,4.7619,14.43,8.1
+785-22-4027,B,Mandalay,Member,Male,Fashion accessories,68.74,1,3.44,72.18,2019-03-30,10:59,Ewallet,68.74,4.7619,3.44,7.1
+367-59-4858,A,Yangon,Normal,Male,Health and beauty,18.57,7,6.5,136.49,2019-03-06,11:58,Cash,129.99,4.7619,6.5,5.9
+840-83-1187,C,Naypyitaw,Normal,Male,Home and lifestyle,51.51,2,5.15,108.17,2019-02-07,12:03,Ewallet,103.02,4.7619,5.15,8.0
+221-69-6026,C,Naypyitaw,Member,Male,Home and lifestyle,41.8,4,8.36,175.56,2019-03-12,17:49,Credit card,167.2,4.7619,8.36,8.9
+806-25-5833,B,Mandalay,Normal,Female,Fashion accessories,47.5,4,9.5,199.5,2019-01-29,12:44,Ewallet,190.0,4.7619,9.5,8.8
+256-68-7121,B,Mandalay,Normal,Male,Home and lifestyle,54.21,3,8.13,170.76,2019-03-21,12:08,Credit card,162.63,4.7619,8.13,9.3
+880-41-2341,A,Yangon,Normal,Male,Food and beverages,18.65,4,3.73,78.33,2019-01-14,13:32,Credit card,74.6,4.7619,3.73,4.4
+163-80-9281,A,Yangon,Member,Female,Food and beverages,14.75,3,2.21,46.46,2019-01-01,10:26,Credit card,44.25,4.7619,2.21,8.6
+219-97-4365,B,Mandalay,Normal,Female,Health and beauty,13.14,4,2.63,55.19,2019-02-28,18:49,Cash,52.56,4.7619,2.63,5.0
+564-26-9409,A,Yangon,Normal,Male,Sports and travel,23.22,1,1.16,24.38,2019-03-18,12:49,Credit card,23.22,4.7619,1.16,7.2
+788-49-1356,B,Mandalay,Normal,Male,Home and lifestyle,83.73,1,4.19,87.92,2019-01-09,14:23,Credit card,83.73,4.7619,4.19,8.4
+692-19-1742,A,Yangon,Normal,Male,Home and lifestyle,33.17,4,6.63,139.31,2019-03-08,12:30,Credit card,132.68,4.7619,6.63,8.5
+170-70-1519,A,Yangon,Normal,Male,Food and beverages,51.82,4,10.36,217.64,2019-02-02,14:13,Ewallet,207.28,4.7619,10.36,5.3
+846-92-7887,C,Naypyitaw,Normal,Male,Electronic accessories,77.63,10,38.81,815.11,2019-01-11,18:05,Cash,776.3,4.7619,38.81,5.1
+182-97-9835,B,Mandalay,Member,Male,Food and beverages,25.78,1,1.29,27.07,2019-03-15,10:23,Credit card,25.78,4.7619,1.29,9.9
+641-26-4648,B,Mandalay,Member,Female,Health and beauty,22.35,10,11.18,234.68,2019-02-28,11:26,Cash,223.5,4.7619,11.18,6.4
+836-79-7948,C,Naypyitaw,Normal,Female,Fashion accessories,88.76,10,44.38,931.98,2019-03-28,20:52,Cash,887.6,4.7619,44.38,5.2
+382-34-2848,A,Yangon,Member,Male,Sports and travel,29.87,5,7.47,156.82,2019-02-28,20:17,Ewallet,149.35,4.7619,7.47,8.4
+311-18-2653,A,Yangon,Member,Male,Sports and travel,60.98,8,24.39,512.23,2019-02-19,14:49,Credit card,487.84,4.7619,24.39,8.3
+350-15-7590,A,Yangon,Normal,Female,Sports and travel,12.39,6,3.72,78.06,2019-01-05,20:36,Ewallet,74.34,4.7619,3.72,6.9
+615-47-4836,A,Yangon,Normal,Male,Fashion accessories,33.42,3,5.01,105.27,2019-02-07,12:45,Ewallet,100.26,4.7619,5.01,9.0
+633-38-7775,C,Naypyitaw,Normal,Male,Food and beverages,60.51,2,6.05,127.07,2019-02-04,18:16,Credit card,121.02,4.7619,6.05,7.1
+279-90-7999,C,Naypyitaw,Normal,Female,Health and beauty,38.33,5,9.58,201.23,2019-02-20,17:40,Credit card,191.65,4.7619,9.58,4.4
+490-77-6222,C,Naypyitaw,Normal,Male,Food and beverages,10.1,1,0.51,10.61,2019-01-19,16:53,Cash,10.1,4.7619,0.51,7.9
+872-78-8758,A,Yangon,Member,Female,Fashion accessories,25.48,9,11.47,240.79,2019-03-21,11:28,Credit card,229.32,4.7619,11.47,6.9
+925-69-1944,A,Yangon,Normal,Male,Sports and travel,94.2,5,23.55,494.55,2019-01-06,13:12,Ewallet,471.0,4.7619,23.55,7.5
+348-42-4331,B,Mandalay,Normal,Female,Health and beauty,27.59,4,5.52,115.88,2019-03-02,10:12,Cash,110.36,4.7619,5.52,4.6
+648-34-1844,A,Yangon,Normal,Male,Sports and travel,28.63,2,2.86,60.12,2019-02-07,15:10,Credit card,57.26,4.7619,2.86,4.8
+994-19-4082,A,Yangon,Member,Male,Fashion accessories,87.43,2,8.74,183.6,2019-01-29,13:21,Cash,174.86,4.7619,8.74,4.3
+115-37-4113,B,Mandalay,Member,Male,Health and beauty,42.16,4,8.43,177.07,2019-01-24,20:36,Credit card,168.64,4.7619,8.43,5.2
+820-36-7498,C,Naypyitaw,Member,Male,Home and lifestyle,89.95,1,4.5,94.45,2019-03-24,17:05,Cash,89.95,4.7619,4.5,4.6
+646-93-6886,B,Mandalay,Normal,Male,Electronic accessories,20.38,5,5.09,106.99,2019-02-25,14:07,Cash,101.9,4.7619,5.09,9.1
+200-70-6246,B,Mandalay,Member,Male,Fashion accessories,77.88,2,7.79,163.55,2019-03-14,17:31,Ewallet,155.76,4.7619,7.79,10.0
+984-38-3390,C,Naypyitaw,Member,Male,Sports and travel,13.98,3,2.1,44.04,2019-02-05,10:19,Credit card,41.94,4.7619,2.1,9.7
+837-63-5836,C,Naypyitaw,Member,Female,Fashion accessories,61.92,10,30.96,650.16,2019-03-13,20:10,Cash,619.2,4.7619,30.96,9.9
+953-41-9180,C,Naypyitaw,Normal,Male,Home and lifestyle,54.88,6,16.46,345.74,2019-02-13,13:58,Cash,329.28,4.7619,16.46,6.3
+757-72-8550,C,Naypyitaw,Member,Male,Food and beverages,45.78,8,18.31,384.55,2019-02-22,15:07,Credit card,366.24,4.7619,18.31,5.9
+600-33-9882,C,Naypyitaw,Member,Female,Home and lifestyle,27.39,10,13.7,287.6,2019-01-10,18:51,Ewallet,273.9,4.7619,13.7,7.5
+149-10-7756,C,Naypyitaw,Member,Female,Food and beverages,42.28,7,14.8,310.76,2019-02-06,14:25,Ewallet,295.96,4.7619,14.8,7.8
+323-74-8471,A,Yangon,Normal,Female,Sports and travel,93.41,9,42.03,882.72,2019-03-25,18:23,Credit card,840.69,4.7619,42.03,6.0
+594-94-8993,C,Naypyitaw,Member,Female,Sports and travel,50.59,10,25.3,531.2,2019-02-20,14:27,Cash,505.9,4.7619,25.3,8.0
+117-77-5501,A,Yangon,Normal,Female,Electronic accessories,59.9,4,11.98,251.58,2019-01-29,20:20,Credit card,239.6,4.7619,11.98,6.3
+540-32-2753,C,Naypyitaw,Member,Female,Fashion accessories,18.52,4,3.7,77.78,2019-01-15,15:43,Credit card,74.08,4.7619,3.7,6.3
+358-55-5379,C,Naypyitaw,Normal,Female,Electronic accessories,29.31,8,11.72,246.2,2019-02-20,18:45,Cash,234.48,4.7619,11.72,5.5
+678-41-4700,B,Mandalay,Normal,Female,Sports and travel,84.41,10,42.2,886.3,2019-03-24,11:35,Credit card,844.1,4.7619,42.2,8.0
+195-61-7213,A,Yangon,Normal,Male,Food and beverages,14.73,7,5.16,108.27,2019-03-26,19:23,Ewallet,103.11,4.7619,5.16,9.5
+275-20-9189,C,Naypyitaw,Normal,Male,Sports and travel,62.11,10,31.06,652.16,2019-01-01,16:02,Ewallet,621.1,4.7619,31.06,8.1
+143-39-4463,C,Naypyitaw,Normal,Male,Food and beverages,60.64,1,3.03,63.67,2019-01-03,13:44,Ewallet,60.64,4.7619,3.03,9.1
+387-79-1539,C,Naypyitaw,Member,Male,Food and beverages,54.68,3,8.2,172.24,2019-02-11,14:00,Ewallet,164.04,4.7619,8.2,8.7
+247-60-2260,C,Naypyitaw,Normal,Female,Sports and travel,39.76,9,17.89,375.73,2019-03-20,20:22,Credit card,357.84,4.7619,17.89,7.4
+793-79-6435,B,Mandalay,Normal,Female,Home and lifestyle,34.33,7,12.02,252.33,2019-01-15,14:46,Credit card,240.31,4.7619,12.02,7.0
+180-74-6666,C,Naypyitaw,Member,Female,Electronic accessories,58.28,3,8.74,183.58,2019-03-27,10:57,Ewallet,174.84,4.7619,8.74,9.1
+719-88-7499,B,Mandalay,Normal,Female,Sports and travel,26.88,10,13.44,282.24,2019-02-22,20:52,Cash,268.8,4.7619,13.44,6.2
+333-55-7150,B,Mandalay,Normal,Female,Sports and travel,19.1,4,3.82,80.22,2019-03-14,15:28,Credit card,76.4,4.7619,3.82,7.4
+187-89-5839,B,Mandalay,Member,Female,Food and beverages,98.39,8,39.36,826.48,2019-02-24,20:25,Ewallet,787.12,4.7619,39.36,6.2
+828-91-3527,B,Mandalay,Normal,Male,Electronic accessories,47.59,2,4.76,99.94,2019-01-11,19:47,Ewallet,95.18,4.7619,4.76,9.0
+415-66-6896,A,Yangon,Normal,Female,Food and beverages,35.6,8,14.24,299.04,2019-01-28,18:52,Ewallet,284.8,4.7619,14.24,4.1
+559-81-9395,B,Mandalay,Normal,Female,Food and beverages,56.84,6,17.05,358.09,2019-02-11,14:41,Cash,341.04,4.7619,17.05,5.0
+195-86-6315,C,Naypyitaw,Normal,Female,Fashion accessories,70.15,2,7.02,147.32,2019-02-03,18:37,Cash,140.3,4.7619,7.02,4.2
+842-81-4977,A,Yangon,Member,Male,Food and beverages,51.56,10,25.78,541.38,2019-02-16,20:12,Cash,515.6,4.7619,25.78,4.8
+374-73-3390,B,Mandalay,Member,Female,Electronic accessories,26.96,5,6.74,141.54,2019-01-31,12:05,Cash,134.8,4.7619,6.74,9.7
+595-19-6916,B,Mandalay,Normal,Female,Home and lifestyle,46.45,3,6.97,146.32,2019-03-13,14:58,Cash,139.35,4.7619,6.97,4.5
+731-35-8501,C,Naypyitaw,Member,Female,Fashion accessories,68.65,10,34.33,720.83,2019-03-19,19:38,Cash,686.5,4.7619,34.33,6.6
+961-89-7224,B,Mandalay,Normal,Male,Fashion accessories,48.8,4,9.76,204.96,2019-01-04,12:32,Credit card,195.2,4.7619,9.76,10.0
+239-48-6253,C,Naypyitaw,Member,Male,Fashion accessories,96.28,7,33.7,707.66,2019-01-04,12:42,Cash,673.96,4.7619,33.7,5.8
+398-98-9044,B,Mandalay,Member,Male,Electronic accessories,91.27,4,18.25,383.33,2019-01-05,13:56,Cash,365.08,4.7619,18.25,9.0
+216-82-4273,B,Mandalay,Member,Female,Health and beauty,20.58,3,3.09,64.83,2019-01-06,10:50,Cash,61.74,4.7619,3.09,4.9
+314-66-5773,C,Naypyitaw,Member,Male,Sports and travel,58.14,1,2.91,61.05,2019-03-23,19:34,Ewallet,58.14,4.7619,2.91,6.4
+410-40-5139,C,Naypyitaw,Member,Male,Home and lifestyle,50.05,10,25.03,525.53,2019-01-06,11:58,Ewallet,500.5,4.7619,25.03,5.9
+712-71-7566,B,Mandalay,Normal,Female,Home and lifestyle,27.04,6,8.11,170.35,2019-01-26,12:57,Cash,162.24,4.7619,8.11,4.6
+931-78-2392,C,Naypyitaw,Member,Female,Sports and travel,88.06,2,8.81,184.93,2019-03-04,15:49,Cash,176.12,4.7619,8.81,9.9
+762-88-1725,A,Yangon,Normal,Male,Health and beauty,85.79,4,17.16,360.32,2019-03-25,16:07,Cash,343.16,4.7619,17.16,8.8
+110-22-5239,A,Yangon,Member,Female,Electronic accessories,59.11,4,11.82,248.26,2019-02-18,20:53,Cash,236.44,4.7619,11.82,9.8
+890-96-9199,B,Mandalay,Member,Male,Health and beauty,73.44,8,29.38,616.9,2019-02-12,15:27,Cash,587.52,4.7619,29.38,6.3
+402-63-2406,A,Yangon,Member,Female,Fashion accessories,42.54,2,4.25,89.33,2019-02-04,11:05,Cash,85.08,4.7619,4.25,4.5
+903-36-9537,B,Mandalay,Normal,Male,Electronic accessories,80.19,8,32.08,673.6,2019-02-09,12:55,Cash,641.52,4.7619,32.08,7.7
+813-67-6225,C,Naypyitaw,Member,Male,Food and beverages,13.17,4,2.63,55.31,2019-01-15,19:12,Credit card,52.68,4.7619,2.63,9.9
+123-53-2791,A,Yangon,Member,Female,Electronic accessories,29.68,4,5.94,124.66,2019-02-15,17:56,Credit card,118.72,4.7619,5.94,9.9
+438-81-7985,A,Yangon,Normal,Female,Home and lifestyle,31.27,6,9.38,197.0,2019-01-05,13:09,Credit card,187.62,4.7619,9.38,4.4
+290-91-8080,A,Yangon,Normal,Female,Home and lifestyle,27.56,2,2.76,57.88,2019-02-20,14:54,Ewallet,55.12,4.7619,2.76,7.2
+706-64-7370,B,Mandalay,Member,Female,Fashion accessories,66.34,8,26.54,557.26,2019-01-18,15:48,Credit card,530.72,4.7619,26.54,7.7
+691-23-9796,A,Yangon,Member,Male,Fashion accessories,87.77,7,30.72,645.11,2019-03-26,11:20,Cash,614.39,4.7619,30.72,4.5
+368-95-9019,A,Yangon,Normal,Male,Sports and travel,30.33,5,7.58,159.23,2019-02-08,16:56,Credit card,151.65,4.7619,7.58,6.3
+456-55-8501,A,Yangon,Member,Male,Health and beauty,79.37,2,7.94,166.68,2019-02-18,14:10,Credit card,158.74,4.7619,7.94,5.9
+788-27-6131,A,Yangon,Member,Female,Fashion accessories,68.79,2,6.88,144.46,2019-03-01,11:26,Ewallet,137.58,4.7619,6.88,5.4
+810-28-9369,B,Mandalay,Normal,Male,Sports and travel,74.97,10,37.49,787.19,2019-01-16,17:56,Credit card,749.7,4.7619,37.49,5.1
+533-33-8973,B,Mandalay,Member,Female,Electronic accessories,19.66,6,5.9,123.86,2019-02-14,15:31,Ewallet,117.96,4.7619,5.9,7.0
+422-67-1878,A,Yangon,Normal,Female,Electronic accessories,49.3,3,7.39,155.29,2019-03-30,11:29,Ewallet,147.9,4.7619,7.39,6.9
+675-74-9109,B,Mandalay,Normal,Male,Electronic accessories,47.96,10,23.98,503.58,2019-01-06,18:35,Cash,479.6,4.7619,23.98,5.4
+271-20-1505,B,Mandalay,Member,Male,Food and beverages,67.38,7,23.58,495.24,2019-01-05,16:58,Ewallet,471.66,4.7619,23.58,6.8
+395-31-8492,C,Naypyitaw,Normal,Female,Sports and travel,90.71,3,13.61,285.74,2019-02-12,17:03,Cash,272.13,4.7619,13.61,8.9
+943-56-9880,C,Naypyitaw,Member,Male,Sports and travel,68.34,8,27.34,574.06,2019-03-11,19:25,Cash,546.72,4.7619,27.34,7.8
+853-93-5055,A,Yangon,Normal,Female,Electronic accessories,87.06,8,34.82,731.3,2019-02-26,13:20,Cash,696.48,4.7619,34.82,8.0
+549-25-4882,A,Yangon,Member,Male,Health and beauty,70.47,10,35.24,739.94,2019-03-27,17:22,Credit card,704.7,4.7619,35.24,6.6
+538-31-3281,C,Naypyitaw,Member,Female,Home and lifestyle,83.09,4,16.62,348.98,2019-02-15,10:44,Credit card,332.36,4.7619,16.62,6.8
+645-45-9827,B,Mandalay,Member,Male,Health and beauty,29.39,6,8.82,185.16,2019-03-08,13:07,Cash,176.34,4.7619,8.82,5.2
+686-44-9428,B,Mandalay,Member,Female,Health and beauty,66.41,2,6.64,139.46,2019-03-08,12:53,Cash,132.82,4.7619,6.64,5.6
+383-93-3078,A,Yangon,Member,Female,Food and beverages,19.97,1,1.0,20.97,2019-03-27,18:09,Cash,19.97,4.7619,1.0,5.2
+879-96-7434,A,Yangon,Normal,Female,Sports and travel,36.22,4,7.24,152.12,2019-02-17,12:52,Cash,144.88,4.7619,7.24,8.6
+524-58-8405,C,Naypyitaw,Member,Female,Electronic accessories,73.73,9,33.18,696.75,2019-01-16,18:21,Credit card,663.57,4.7619,33.18,6.9
+811-57-8449,B,Mandalay,Normal,Male,Sports and travel,23.27,4,4.65,97.73,2019-01-25,12:18,Credit card,93.08,4.7619,4.65,4.8
+848-68-6869,A,Yangon,Member,Male,Fashion accessories,59.52,9,26.78,562.46,2019-03-04,11:04,Cash,535.68,4.7619,26.78,6.9
+606-44-6289,A,Yangon,Normal,Male,Sports and travel,80.4,6,24.12,506.52,2019-03-08,11:48,Ewallet,482.4,4.7619,24.12,6.7
+972-72-6631,C,Naypyitaw,Member,Female,Food and beverages,83.85,3,12.58,264.13,2019-01-22,13:21,Cash,251.55,4.7619,12.58,5.1
+227-30-8230,A,Yangon,Normal,Female,Health and beauty,52.07,4,10.41,218.69,2019-02-04,17:14,Cash,208.28,4.7619,10.41,8.5
+805-26-5945,A,Yangon,Member,Male,Food and beverages,38.25,2,3.83,80.33,2019-01-25,14:07,Cash,76.5,4.7619,3.83,6.6
+184-57-3711,B,Mandalay,Member,Male,Sports and travel,37.27,9,16.77,352.2,2019-02-02,19:14,Credit card,335.43,4.7619,16.77,8.6
+873-39-8032,C,Naypyitaw,Member,Female,Food and beverages,93.7,4,18.74,393.54,2019-02-14,16:38,Cash,374.8,4.7619,18.74,9.2
+235-85-4705,A,Yangon,Normal,Female,Food and beverages,99.89,5,24.97,524.42,2019-02-24,14:53,Cash,499.45,4.7619,24.97,9.5
+980-64-3165,A,Yangon,Normal,Female,Fashion accessories,81.23,4,16.25,341.17,2019-02-11,18:04,Ewallet,324.92,4.7619,16.25,4.1
+925-23-2690,C,Naypyitaw,Normal,Male,Health and beauty,52.95,5,13.24,277.99,2019-02-13,15:24,Ewallet,264.75,4.7619,13.24,7.4
+892-27-3340,B,Mandalay,Member,Female,Sports and travel,59.69,7,20.89,438.72,2019-03-16,20:06,Ewallet,417.83,4.7619,20.89,5.4
+459-37-3480,B,Mandalay,Normal,Male,Health and beauty,81.37,1,4.07,85.44,2019-03-17,18:59,Ewallet,81.37,4.7619,4.07,9.2
+243-25-7291,A,Yangon,Normal,Male,Fashion accessories,90.09,2,9.01,189.19,2019-01-28,11:24,Ewallet,180.18,4.7619,9.01,5.6
+383-92-2380,A,Yangon,Member,Male,Home and lifestyle,64.57,7,22.6,474.59,2019-03-25,14:20,Credit card,451.99,4.7619,22.6,7.3
+968-94-5942,A,Yangon,Member,Female,Home and lifestyle,36.67,3,5.5,115.51,2019-01-16,12:11,Cash,110.01,4.7619,5.5,4.3
+155-40-9108,C,Naypyitaw,Normal,Female,Fashion accessories,95.44,8,38.18,801.7,2019-02-05,10:50,Credit card,763.52,4.7619,38.18,8.1
+172-77-1197,C,Naypyitaw,Normal,Male,Food and beverages,27.27,8,10.91,229.07,2019-01-16,12:48,Credit card,218.16,4.7619,10.91,5.6
+474-79-3830,B,Mandalay,Normal,Female,Food and beverages,92.2,8,36.88,774.48,2019-01-13,13:40,Ewallet,737.6,4.7619,36.88,8.9
+368-37-1652,A,Yangon,Member,Male,Electronic accessories,31.17,10,15.59,327.29,2019-01-25,13:57,Credit card,311.7,4.7619,15.59,5.6
+613-63-7939,C,Naypyitaw,Normal,Female,Sports and travel,48.7,10,24.35,511.35,2019-02-08,17:15,Credit card,487.0,4.7619,24.35,8.7
+256-45-2369,C,Naypyitaw,Normal,Female,Electronic accessories,79.47,6,23.84,500.66,2019-02-03,18:50,Ewallet,476.82,4.7619,23.84,5.3
+649-51-7401,A,Yangon,Member,Male,Home and lifestyle,10.39,6,3.12,65.46,2019-02-20,13:59,Credit card,62.34,4.7619,3.12,4.2
+159-41-2412,A,Yangon,Normal,Female,Electronic accessories,28.72,9,12.92,271.4,2019-02-16,18:48,Credit card,258.48,4.7619,12.92,4.5
+416-95-3877,A,Yangon,Member,Female,Home and lifestyle,45.57,4,9.11,191.39,2019-03-08,11:22,Credit card,182.28,4.7619,9.11,5.1
+267-73-6680,A,Yangon,Normal,Female,Electronic accessories,27.59,6,8.28,173.82,2019-02-06,14:28,Credit card,165.54,4.7619,8.28,9.2
+850-25-1480,B,Mandalay,Normal,Male,Fashion accessories,67.8,8,27.12,569.52,2019-03-03,11:58,Ewallet,542.4,4.7619,27.12,6.5
+829-83-2262,B,Mandalay,Normal,Male,Electronic accessories,46.3,3,6.94,145.84,2019-03-24,10:14,Ewallet,138.9,4.7619,6.94,8.4
+979-82-3734,B,Mandalay,Normal,Female,Fashion accessories,77.91,10,38.95,818.05,2019-01-09,14:28,Ewallet,779.1,4.7619,38.95,5.2
+790-24-4742,C,Naypyitaw,Member,Female,Health and beauty,26.68,5,6.67,140.07,2019-02-11,12:17,Ewallet,133.4,4.7619,6.67,8.8
+147-70-6963,A,Yangon,Normal,Female,Food and beverages,91.68,6,27.5,577.58,2019-03-13,17:15,Ewallet,550.08,4.7619,27.5,5.6
+922-93-7870,C,Naypyitaw,Member,Male,Fashion accessories,32.93,3,4.94,103.73,2019-01-13,10:56,Credit card,98.79,4.7619,4.94,6.4
+377-19-7108,B,Mandalay,Member,Female,Food and beverages,30.22,5,7.55,158.65,2019-03-17,16:23,Credit card,151.1,4.7619,7.55,4.2
+510-18-8620,A,Yangon,Normal,Male,Fashion accessories,24.57,8,9.83,206.39,2019-02-26,14:46,Credit card,196.56,4.7619,9.83,5.3
+108-57-4287,B,Mandalay,Normal,Male,Home and lifestyle,92.57,7,32.4,680.39,2019-03-17,12:50,Ewallet,647.99,4.7619,32.4,5.4
+477-85-9083,B,Mandalay,Member,Female,Food and beverages,14.55,9,6.55,137.5,2019-03-19,15:18,Cash,130.95,4.7619,6.55,7.7
+338-79-6675,A,Yangon,Member,Male,Food and beverages,78.4,7,27.44,576.24,2019-01-12,11:46,Credit card,548.8,4.7619,27.44,9.6
+969-49-2703,B,Mandalay,Member,Female,Electronic accessories,75.55,10,37.77,793.27,2019-02-09,10:52,Ewallet,755.5,4.7619,37.77,7.2
+828-45-2524,A,Yangon,Member,Female,Health and beauty,77.03,1,3.85,80.88,2019-03-15,11:44,Credit card,77.03,4.7619,3.85,5.7
+817-57-8511,B,Mandalay,Member,Female,Electronic accessories,20.61,10,10.3,216.4,2019-01-22,13:30,Credit card,206.1,4.7619,10.3,7.0
+176-85-2020,B,Mandalay,Normal,Female,Fashion accessories,62.44,9,28.1,590.06,2019-02-05,19:47,Cash,561.96,4.7619,28.1,9.5
+920-60-6345,B,Mandalay,Normal,Male,Fashion accessories,32.21,8,12.88,270.56,2019-03-07,13:40,Ewallet,257.68,4.7619,12.88,7.1
+239-84-2785,A,Yangon,Member,Female,Food and beverages,26.97,4,5.39,113.27,2019-03-12,14:57,Cash,107.88,4.7619,5.39,8.3
+516-25-9780,B,Mandalay,Normal,Female,Electronic accessories,92.61,2,9.26,194.48,2019-03-29,14:21,Cash,185.22,4.7619,9.26,7.8
+972-25-2481,B,Mandalay,Member,Male,Home and lifestyle,52.65,1,2.63,55.28,2019-03-29,12:05,Credit card,52.65,4.7619,2.63,6.5
+141-37-6370,C,Naypyitaw,Member,Female,Home and lifestyle,88.8,1,4.44,93.24,2019-01-26,15:47,Cash,88.8,4.7619,4.44,6.3
+625-16-5896,B,Mandalay,Normal,Female,Food and beverages,98.2,5,24.55,515.55,2019-03-20,18:18,Cash,491.0,4.7619,24.55,8.6
+669-80-5093,B,Mandalay,Member,Male,Food and beverages,40.32,3,6.05,127.01,2019-02-23,13:39,Ewallet,120.96,4.7619,6.05,9.0
+112-17-4641,A,Yangon,Member,Female,Home and lifestyle,12.2,5,3.05,64.05,2019-01-20,20:42,Cash,61.0,4.7619,3.05,7.4
+745-92-2376,C,Naypyitaw,Normal,Female,Food and beverages,54.6,5,13.65,286.65,2019-01-05,14:20,Ewallet,273.0,4.7619,13.65,9.2
+761-66-3110,A,Yangon,Member,Male,Food and beverages,12.78,9,5.75,120.77,2019-02-05,14:56,Cash,115.02,4.7619,5.75,4.3
+272-83-8096,A,Yangon,Normal,Male,Food and beverages,77.47,6,23.24,488.06,2019-01-23,15:51,Credit card,464.82,4.7619,23.24,8.5
+276-55-4517,B,Mandalay,Member,Male,Fashion accessories,89.71,3,13.46,282.59,2019-01-20,16:31,Ewallet,269.13,4.7619,13.46,8.7
+728-89-5026,A,Yangon,Normal,Male,Electronic accessories,32.11,8,12.84,269.72,2019-01-21,14:01,Credit card,256.88,4.7619,12.84,9.8
+162-21-5583,B,Mandalay,Normal,Female,Electronic accessories,73.9,2,7.39,155.19,2019-02-26,14:44,Credit card,147.8,4.7619,7.39,7.2
+355-90-9907,C,Naypyitaw,Member,Male,Home and lifestyle,52.85,2,5.29,110.99,2019-02-10,10:38,Cash,105.7,4.7619,5.29,5.2
+657-72-6636,B,Mandalay,Normal,Male,Fashion accessories,89.93,9,40.47,849.84,2019-03-14,10:20,Ewallet,809.37,4.7619,40.47,7.5
+711-38-1480,B,Mandalay,Normal,Female,Home and lifestyle,22.69,3,3.4,71.47,2019-03-28,11:54,Cash,68.07,4.7619,3.4,9.5
+466-84-4813,C,Naypyitaw,Member,Female,Fashion accessories,39.89,9,17.95,376.96,2019-01-16,13:12,Ewallet,359.01,4.7619,17.95,4.5
+646-17-4594,B,Mandalay,Normal,Male,Health and beauty,20.81,4,4.16,87.4,2019-01-07,10:59,Ewallet,83.24,4.7619,4.16,4.4
+342-85-6210,A,Yangon,Normal,Female,Home and lifestyle,21.93,6,6.58,138.16,2019-03-15,18:34,Cash,131.58,4.7619,6.58,8.6
+677-28-4084,C,Naypyitaw,Normal,Male,Food and beverages,66.78,5,16.7,350.6,2019-03-20,13:38,Ewallet,333.9,4.7619,16.7,7.1
+157-39-4584,A,Yangon,Member,Male,Food and beverages,74.15,5,18.54,389.29,2019-02-09,17:20,Credit card,370.75,4.7619,18.54,6.8
+925-26-6582,A,Yangon,Member,Male,Food and beverages,25.27,5,6.32,132.67,2019-03-12,18:15,Ewallet,126.35,4.7619,6.32,4.9
+821-28-2817,C,Naypyitaw,Normal,Female,Electronic accessories,32.17,8,12.87,270.23,2019-03-16,17:19,Credit card,257.36,4.7619,12.87,8.1
+700-22-6514,B,Mandalay,Normal,Male,Food and beverages,87.08,9,39.19,822.91,2019-01-07,19:45,Ewallet,783.72,4.7619,39.19,5.8
+547-91-8982,C,Naypyitaw,Normal,Female,Home and lifestyle,29.5,5,7.38,154.88,2019-03-03,17:54,Credit card,147.5,4.7619,7.38,5.8
+728-55-4657,C,Naypyitaw,Member,Male,Fashion accessories,61.2,3,9.18,192.78,2019-01-26,13:33,Credit card,183.6,4.7619,9.18,7.7
+230-32-1029,B,Mandalay,Normal,Female,Fashion accessories,64.93,2,6.49,136.35,2019-02-25,20:08,Cash,129.86,4.7619,6.49,8.2
+326-91-2705,C,Naypyitaw,Normal,Female,Fashion accessories,70.73,6,21.22,445.6,2019-03-02,16:04,Ewallet,424.38,4.7619,21.22,6.7
+455-50-3750,A,Yangon,Member,Male,Electronic accessories,46.81,5,11.7,245.75,2019-01-08,20:13,Cash,234.05,4.7619,11.7,6.6
+355-98-2110,A,Yangon,Normal,Male,Home and lifestyle,76.86,8,30.74,645.62,2019-01-22,19:49,Credit card,614.88,4.7619,30.74,7.3
+149-59-8179,A,Yangon,Normal,Female,Health and beauty,78.44,10,39.22,823.62,2019-02-12,15:29,Cash,784.4,4.7619,39.22,7.7
+459-79-7149,B,Mandalay,Member,Male,Home and lifestyle,93.52,10,46.76,981.96,2019-02-13,20:31,Credit card,935.2,4.7619,46.76,7.6
+876-97-4695,C,Naypyitaw,Member,Male,Food and beverages,76.38,2,7.64,160.4,2019-01-07,14:30,Ewallet,152.76,4.7619,7.64,6.9
+120-50-5278,B,Mandalay,Member,Female,Fashion accessories,92.95,4,18.59,390.39,2019-02-13,16:28,Cash,371.8,4.7619,18.59,9.8
+849-19-9962,A,Yangon,Member,Male,Sports and travel,50.55,6,15.16,318.46,2019-01-17,14:13,Credit card,303.3,4.7619,15.16,4.6
+821-13-8066,B,Mandalay,Member,Male,Food and beverages,10.05,7,3.52,73.87,2019-02-08,14:46,Ewallet,70.35,4.7619,3.52,8.4
+310-34-7705,B,Mandalay,Normal,Male,Fashion accessories,12.89,3,1.93,40.6,2019-02-20,20:09,Ewallet,38.67,4.7619,1.93,9.6
+502-83-9043,A,Yangon,Member,Female,Electronic accessories,25.06,5,6.27,131.57,2019-02-25,12:19,Cash,125.3,4.7619,6.27,7.8
+401-94-8869,A,Yangon,Member,Female,Food and beverages,47.1,3,7.07,148.37,2019-03-09,11:13,Ewallet,141.3,4.7619,7.07,9.4
+398-20-8758,C,Naypyitaw,Member,Male,Home and lifestyle,55.02,2,5.5,115.54,2019-03-09,15:50,Cash,110.04,4.7619,5.5,10.0
+776-43-2493,B,Mandalay,Normal,Female,Electronic accessories,30.16,8,12.06,253.34,2019-01-26,13:15,Cash,241.28,4.7619,12.06,5.6
+291-67-1731,B,Mandalay,Normal,Male,Electronic accessories,62.42,8,24.97,524.33,2019-03-30,10:59,Ewallet,499.36,4.7619,24.97,7.2
+677-17-3476,B,Mandalay,Member,Female,Sports and travel,67.51,8,27.0,567.08,2019-03-18,14:55,Credit card,540.08,4.7619,27.0,5.2
+874-85-4727,B,Mandalay,Member,Male,Home and lifestyle,57.57,7,20.15,423.14,2019-03-16,12:18,Cash,402.99,4.7619,20.15,6.6
+803-70-4860,C,Naypyitaw,Normal,Male,Food and beverages,98.71,5,24.68,518.23,2019-03-29,20:54,Credit card,493.55,4.7619,24.68,8.8
+614-83-9467,A,Yangon,Member,Female,Health and beauty,34.22,1,1.71,35.93,2019-01-29,17:32,Cash,34.22,4.7619,1.71,7.4
+271-37-4157,A,Yangon,Member,Female,Electronic accessories,55.5,6,16.65,349.65,2019-02-26,14:24,Credit card,333.0,4.7619,16.65,8.5
+306-90-3422,B,Mandalay,Normal,Male,Health and beauty,40.02,5,10.01,210.11,2019-01-30,15:07,Ewallet,200.1,4.7619,10.01,5.1
+497-81-7510,A,Yangon,Normal,Male,Electronic accessories,86.55,10,43.28,908.78,2019-02-09,10:13,Ewallet,865.5,4.7619,43.28,8.6
+738-85-9561,C,Naypyitaw,Normal,Female,Electronic accessories,59.86,2,5.99,125.71,2019-01-02,20:18,Ewallet,119.72,4.7619,5.99,5.1
+702-84-2641,C,Naypyitaw,Member,Female,Home and lifestyle,69.03,9,31.06,652.33,2019-01-25,17:03,Credit card,621.27,4.7619,31.06,4.3
+998-62-5327,B,Mandalay,Normal,Male,Sports and travel,62.36,9,28.06,589.3,2019-01-02,10:50,Cash,561.24,4.7619,28.06,4.9
+276-45-7602,A,Yangon,Member,Male,Food and beverages,64.59,3,9.69,203.46,2019-02-09,17:26,Cash,193.77,4.7619,9.69,4.4
+343-16-8785,C,Naypyitaw,Normal,Male,Food and beverages,82.25,7,28.79,604.54,2019-03-21,11:00,Cash,575.75,4.7619,28.79,5.1
+387-72-2609,B,Mandalay,Member,Female,Fashion accessories,91.35,4,18.27,383.67,2019-02-18,17:09,Credit card,365.4,4.7619,18.27,5.2
+892-51-5414,B,Mandalay,Normal,Female,Fashion accessories,69.4,2,6.94,145.74,2019-03-06,12:35,Ewallet,138.8,4.7619,6.94,9.7
+858-72-9462,B,Mandalay,Normal,Female,Electronic accessories,54.47,6,16.34,343.16,2019-01-27,20:28,Ewallet,326.82,4.7619,16.34,6.2
+418-74-7609,A,Yangon,Member,Female,Food and beverages,30.2,8,12.08,253.68,2019-01-05,11:21,Ewallet,241.6,4.7619,12.08,8.3
+355-14-8478,A,Yangon,Member,Male,Home and lifestyle,11.66,4,2.33,48.97,2019-02-09,15:38,Cash,46.64,4.7619,2.33,7.7
+943-69-9275,B,Mandalay,Normal,Female,Home and lifestyle,79.9,6,23.97,503.37,2019-03-14,12:42,Ewallet,479.4,4.7619,23.97,4.6
+600-86-8308,B,Mandalay,Member,Male,Sports and travel,52.75,7,18.46,387.71,2019-02-23,17:14,Cash,369.25,4.7619,18.46,4.3
+267-43-2480,B,Mandalay,Normal,Female,Electronic accessories,30.12,6,9.04,189.76,2019-02-10,11:24,Ewallet,180.72,4.7619,9.04,5.1
+898-37-4626,C,Naypyitaw,Member,Female,Fashion accessories,84.2,6,25.26,530.46,2019-03-24,14:12,Cash,505.2,4.7619,25.26,9.6
+120-97-1145,C,Naypyitaw,Normal,Female,Sports and travel,11.61,4,2.32,48.76,2019-03-24,15:57,Credit card,46.44,4.7619,2.32,4.1
+329-42-6004,A,Yangon,Normal,Male,Health and beauty,78.67,8,31.47,660.83,2019-03-28,12:54,Cash,629.36,4.7619,31.47,9.8
+358-37-8646,B,Mandalay,Normal,Male,Sports and travel,59.53,8,23.81,500.05,2019-01-07,10:50,Ewallet,476.24,4.7619,23.81,7.7
+778-57-5631,C,Naypyitaw,Normal,Female,Electronic accessories,65.33,5,16.33,342.98,2019-02-07,17:34,Cash,326.65,4.7619,16.33,4.9
+755-51-5536,B,Mandalay,Normal,Male,Fashion accessories,76.58,8,30.63,643.27,2019-01-07,17:43,Credit card,612.64,4.7619,30.63,9.1
+158-86-7620,A,Yangon,Normal,Female,Home and lifestyle,52.52,8,21.01,441.17,2019-02-15,15:18,Credit card,420.16,4.7619,21.01,9.8
+402-43-7857,B,Mandalay,Normal,Male,Home and lifestyle,75.98,1,3.8,79.78,2019-02-02,20:10,Credit card,75.98,4.7619,3.8,5.3
+685-34-6622,C,Naypyitaw,Member,Male,Health and beauty,51.75,6,15.53,326.03,2019-03-25,15:44,Credit card,310.5,4.7619,15.53,5.3
+619-48-3785,B,Mandalay,Member,Male,Food and beverages,87.36,7,30.58,642.1,2019-02-03,12:51,Ewallet,611.52,4.7619,30.58,5.5
+364-81-3999,C,Naypyitaw,Normal,Female,Fashion accessories,65.68,5,16.42,344.82,2019-03-24,11:15,Ewallet,328.4,4.7619,16.42,8.2
+992-49-7889,C,Naypyitaw,Normal,Male,Fashion accessories,98.86,6,29.66,622.82,2019-01-14,14:05,Cash,593.16,4.7619,29.66,8.0
+971-25-8709,B,Mandalay,Member,Female,Electronic accessories,40.58,4,8.12,170.44,2019-01-07,14:28,Ewallet,162.32,4.7619,8.12,8.5
+222-97-7253,C,Naypyitaw,Normal,Male,Food and beverages,35.66,6,10.7,224.66,2019-01-30,10:50,Ewallet,213.96,4.7619,10.7,7.1
+305-53-7704,A,Yangon,Normal,Female,Fashion accessories,85.85,1,4.29,90.14,2019-02-09,18:57,Credit card,85.85,4.7619,4.29,7.9
+897-20-8988,A,Yangon,Normal,Female,Fashion accessories,20.43,4,4.09,85.81,2019-03-20,17:29,Ewallet,81.72,4.7619,4.09,4.8
+562-45-4430,A,Yangon,Member,Female,Electronic accessories,23.74,2,2.37,49.85,2019-03-03,11:02,Ewallet,47.48,4.7619,2.37,5.7
+729-65-8035,A,Yangon,Normal,Male,Health and beauty,22.58,3,3.39,71.13,2019-02-09,17:24,Cash,67.74,4.7619,3.39,7.1
+138-78-4267,A,Yangon,Normal,Female,Health and beauty,35.17,5,8.79,184.64,2019-01-03,17:36,Credit card,175.85,4.7619,8.79,6.2
+118-96-1067,A,Yangon,Member,Female,Home and lifestyle,68.62,8,27.45,576.41,2019-01-10,14:00,Cash,548.96,4.7619,27.45,5.5
+232-23-7284,B,Mandalay,Normal,Female,Food and beverages,51.09,4,10.22,214.58,2019-02-05,18:48,Ewallet,204.36,4.7619,10.22,6.3
+397-68-9524,B,Mandalay,Normal,Male,Health and beauty,57.74,3,8.66,181.88,2019-02-22,11:01,Ewallet,173.22,4.7619,8.66,7.1
+601-55-4087,B,Mandalay,Member,Male,Food and beverages,41.03,9,18.46,387.73,2019-02-07,18:06,Ewallet,369.27,4.7619,18.46,8.7
+234-37-1359,C,Naypyitaw,Member,Female,Electronic accessories,94.82,4,18.96,398.24,2019-01-02,20:36,Credit card,379.28,4.7619,18.96,8.6
+484-91-5190,A,Yangon,Member,Female,Sports and travel,35.63,8,14.25,299.29,2019-03-12,15:37,Credit card,285.04,4.7619,14.25,9.6
+149-98-2897,A,Yangon,Normal,Male,Electronic accessories,98.29,8,39.32,825.64,2019-01-04,14:26,Credit card,786.32,4.7619,39.32,7.3
+585-99-3508,B,Mandalay,Member,Female,Fashion accessories,23.21,8,9.28,194.96,2019-01-30,11:59,Credit card,185.68,4.7619,9.28,4.1
+778-76-5423,A,Yangon,Member,Male,Home and lifestyle,50.73,2,5.07,106.53,2019-03-16,15:19,Ewallet,101.46,4.7619,5.07,6.9
+836-89-2928,C,Naypyitaw,Normal,Female,Home and lifestyle,98.02,3,14.7,308.76,2019-02-12,10:07,Cash,294.06,4.7619,14.7,4.3
+723-35-5308,A,Yangon,Member,Male,Home and lifestyle,95.09,10,47.55,998.45,2019-01-24,18:30,Cash,950.9,4.7619,47.55,4.5
+140-80-9132,A,Yangon,Member,Male,Fashion accessories,48.13,1,2.41,50.54,2019-03-24,18:30,Ewallet,48.13,4.7619,2.41,9.8
+787-21-2809,A,Yangon,Normal,Female,Health and beauty,33.3,9,14.98,314.68,2019-02-14,17:51,Credit card,299.7,4.7619,14.98,6.7
+840-22-5192,A,Yangon,Member,Male,Health and beauty,35.15,5,8.79,184.54,2019-03-18,19:23,Cash,175.75,4.7619,8.79,7.2
+575-16-2635,B,Mandalay,Member,Female,Health and beauty,97.89,3,14.68,308.35,2019-01-17,17:18,Cash,293.67,4.7619,14.68,4.2
+420-64-2898,C,Naypyitaw,Member,Female,Food and beverages,45.27,6,13.58,285.2,2019-01-18,17:40,Ewallet,271.62,4.7619,13.58,5.1
+762-31-6384,C,Naypyitaw,Normal,Male,Health and beauty,70.73,4,14.15,297.07,2019-01-24,15:21,Cash,282.92,4.7619,14.15,6.1
+195-57-6615,C,Naypyitaw,Member,Female,Electronic accessories,74.51,5,18.63,391.18,2019-02-11,17:21,Cash,372.55,4.7619,18.63,9.1
+955-59-8835,B,Mandalay,Normal,Female,Food and beverages,61.48,3,9.22,193.66,2019-01-20,10:54,Credit card,184.44,4.7619,9.22,6.1
+160-30-2699,C,Naypyitaw,Normal,Male,Home and lifestyle,13.51,6,4.05,85.11,2019-02-14,16:07,Credit card,81.06,4.7619,4.05,5.4
+285-88-7221,B,Mandalay,Normal,Female,Health and beauty,77.24,4,15.45,324.41,2019-01-12,13:48,Credit card,308.96,4.7619,15.45,9.6
+594-72-2850,A,Yangon,Normal,Male,Food and beverages,64.59,2,6.46,135.64,2019-03-05,14:42,Cash,129.18,4.7619,6.46,10.0
+421-11-9598,C,Naypyitaw,Member,Male,Electronic accessories,40.74,6,12.22,256.66,2019-01-15,11:31,Credit card,244.44,4.7619,12.22,7.2
+733-22-8091,C,Naypyitaw,Member,Male,Fashion accessories,26.01,5,6.5,136.55,2019-02-24,13:00,Credit card,130.05,4.7619,6.5,9.6
+494-29-1894,C,Naypyitaw,Member,Female,Electronic accessories,33.81,3,5.07,106.5,2019-01-04,20:06,Cash,101.43,4.7619,5.07,5.4
+990-31-2226,B,Mandalay,Normal,Male,Fashion accessories,34.65,9,15.59,327.44,2019-01-03,13:16,Cash,311.85,4.7619,15.59,5.2
+619-38-7203,A,Yangon,Normal,Female,Food and beverages,44.08,5,11.02,231.42,2019-02-04,20:20,Cash,220.4,4.7619,11.02,6.0
+558-21-9166,C,Naypyitaw,Normal,Male,Food and beverages,18.08,7,6.33,132.89,2019-01-03,12:12,Cash,126.56,4.7619,6.33,8.5
+769-12-2681,C,Naypyitaw,Normal,Male,Food and beverages,99.17,4,19.83,416.51,2019-03-24,10:30,Credit card,396.68,4.7619,19.83,7.2
+945-21-5990,A,Yangon,Member,Male,Health and beauty,38.31,1,1.92,40.23,2019-03-10,10:45,Cash,38.31,4.7619,1.92,9.1
+936-38-8445,A,Yangon,Normal,Male,Home and lifestyle,90.6,2,9.06,190.26,2019-02-08,11:46,Cash,181.2,4.7619,9.06,8.8
+563-24-2596,C,Naypyitaw,Member,Female,Fashion accessories,37.76,1,1.89,39.65,2019-03-24,15:05,Credit card,37.76,4.7619,1.89,10.0
+660-76-7125,B,Mandalay,Member,Female,Health and beauty,79.31,1,3.97,83.28,2019-01-09,13:39,Cash,79.31,4.7619,3.97,4.2
+941-62-2752,A,Yangon,Normal,Female,Fashion accessories,79.32,8,31.73,666.29,2019-03-13,18:36,Cash,634.56,4.7619,31.73,9.1
+568-34-6536,A,Yangon,Member,Male,Food and beverages,18.81,8,7.52,158.0,2019-01-25,20:24,Credit card,150.48,4.7619,7.52,4.3
+702-25-8381,C,Naypyitaw,Normal,Female,Health and beauty,50.34,5,12.59,264.29,2019-01-24,20:23,Ewallet,251.7,4.7619,12.59,6.6
+853-16-8091,C,Naypyitaw,Normal,Female,Home and lifestyle,89.15,2,8.92,187.22,2019-01-25,19:53,Ewallet,178.3,4.7619,8.92,6.6
+934-26-2696,C,Naypyitaw,Normal,Male,Electronic accessories,39.5,8,15.8,331.8,2019-02-14,10:25,Cash,316.0,4.7619,15.8,5.5
+723-98-5067,B,Mandalay,Normal,Male,Health and beauty,55.24,1,2.76,58.0,2019-01-14,18:21,Cash,55.24,4.7619,2.76,7.4
+924-27-3263,B,Mandalay,Normal,Male,Health and beauty,47.21,5,11.8,247.85,2019-03-15,20:15,Credit card,236.05,4.7619,11.8,9.8
+828-80-4560,B,Mandalay,Member,Female,Sports and travel,80.62,5,20.16,423.26,2019-03-28,16:50,Cash,403.1,4.7619,20.16,4.9
+453-96-3173,C,Naypyitaw,Member,Male,Home and lifestyle,57.38,6,17.21,361.49,2019-01-16,12:49,Cash,344.28,4.7619,17.21,7.5
+591-84-7839,C,Naypyitaw,Normal,Male,Home and lifestyle,33.71,2,3.37,70.79,2019-03-24,20:06,Credit card,67.42,4.7619,3.37,7.4
+125-58-3381,A,Yangon,Member,Female,Fashion accessories,74.89,3,11.23,235.9,2019-01-06,13:35,Ewallet,224.67,4.7619,11.23,8.9
+799-42-3399,B,Mandalay,Member,Male,Fashion accessories,16.08,6,4.82,101.3,2019-02-15,13:15,Credit card,96.48,4.7619,4.82,8.0
+467-67-2679,A,Yangon,Member,Male,Fashion accessories,20.68,4,4.14,86.86,2019-03-25,12:53,Credit card,82.72,4.7619,4.14,5.1
+809-95-1769,B,Mandalay,Normal,Male,Electronic accessories,39.09,2,3.91,82.09,2019-02-22,13:43,Credit card,78.18,4.7619,3.91,6.7
+665-16-1212,B,Mandalay,Normal,Female,Sports and travel,24.07,8,9.63,202.19,2019-01-10,17:59,Cash,192.56,4.7619,9.63,6.7
+748-92-7025,A,Yangon,Member,Female,Fashion accessories,88.53,3,13.28,278.87,2019-02-12,18:55,Ewallet,265.59,4.7619,13.28,4.5
+176-33-3847,C,Naypyitaw,Member,Male,Food and beverages,20.26,6,6.08,127.64,2019-03-24,17:56,Cash,121.56,4.7619,6.08,5.9
+370-26-3636,C,Naypyitaw,Normal,Female,Fashion accessories,41.96,7,14.69,308.41,2019-02-10,18:24,Credit card,293.72,4.7619,14.69,5.1
+140-29-6285,A,Yangon,Member,Male,Electronic accessories,90.85,9,40.88,858.53,2019-01-23,15:42,Credit card,817.65,4.7619,40.88,4.4
+466-19-6207,C,Naypyitaw,Member,Female,Sports and travel,13.49,2,1.35,28.33,2019-02-28,11:20,Credit card,26.98,4.7619,1.35,7.9
+525-79-9798,A,Yangon,Normal,Female,Fashion accessories,18.46,8,7.38,155.06,2019-03-26,19:44,Ewallet,147.68,4.7619,7.38,9.3
+439-52-6911,C,Naypyitaw,Normal,Female,Health and beauty,22.28,9,10.03,210.55,2019-01-29,20:22,Credit card,200.52,4.7619,10.03,7.2
+586-81-1144,C,Naypyitaw,Member,Male,Electronic accessories,36.72,9,16.52,347.0,2019-01-06,15:22,Credit card,330.48,4.7619,16.52,5.5
+736-41-1653,C,Naypyitaw,Normal,Male,Health and beauty,44.73,2,4.47,93.93,2019-01-18,17:15,Ewallet,89.46,4.7619,4.47,7.8
+362-79-5633,B,Mandalay,Member,Male,Electronic accessories,44.93,3,6.74,141.53,2019-01-31,17:32,Credit card,134.79,4.7619,6.74,8.6
+598-15-5856,B,Mandalay,Member,Male,Electronic accessories,44.1,3,6.62,138.92,2019-02-22,12:57,Ewallet,132.3,4.7619,6.62,7.1
+891-78-9736,A,Yangon,Member,Female,Fashion accessories,91.88,10,45.94,964.74,2019-03-12,13:03,Credit card,918.8,4.7619,45.94,6.6
+985-97-7950,A,Yangon,Member,Female,Sports and travel,72.85,6,21.86,458.96,2019-03-29,18:27,Credit card,437.1,4.7619,21.86,4.6
+893-65-2181,C,Naypyitaw,Member,Female,Electronic accessories,60.58,1,3.03,63.61,2019-01-12,17:45,Cash,60.58,4.7619,3.03,7.0
+189-19-1889,A,Yangon,Member,Male,Sports and travel,75.11,9,33.8,709.79,2019-03-19,16:37,Credit card,675.99,4.7619,33.8,7.7
+364-62-7357,A,Yangon,Normal,Male,Electronic accessories,77.91,6,23.37,490.83,2019-03-16,15:52,Ewallet,467.46,4.7619,23.37,4.2
+789-25-9762,B,Mandalay,Member,Female,Home and lifestyle,60.06,8,24.02,504.5,2019-01-20,11:51,Credit card,480.48,4.7619,24.02,7.9
+817-19-6860,A,Yangon,Member,Male,Home and lifestyle,47.82,1,2.39,50.21,2019-01-17,19:20,Cash,47.82,4.7619,2.39,8.2
+188-46-8170,C,Naypyitaw,Normal,Male,Home and lifestyle,28.39,7,9.94,208.67,2019-01-09,15:53,Ewallet,198.73,4.7619,9.94,8.6
+260-78-4602,B,Mandalay,Member,Male,Home and lifestyle,27.98,3,4.2,88.14,2019-01-27,12:58,Credit card,83.94,4.7619,4.2,8.2
+749-28-5883,B,Mandalay,Normal,Female,Sports and travel,64.95,3,9.74,204.59,2019-01-28,16:17,Credit card,194.85,4.7619,9.74,4.2
+226-15-1082,A,Yangon,Normal,Female,Fashion accessories,75.56,7,26.45,555.37,2019-01-04,19:00,Credit card,528.92,4.7619,26.45,8.4
+843-54-4469,C,Naypyitaw,Normal,Female,Food and beverages,95.4,4,19.08,400.68,2019-03-09,12:28,Ewallet,381.6,4.7619,19.08,6.9
+954-42-4183,C,Naypyitaw,Member,Female,Sports and travel,49.25,1,2.46,51.71,2019-01-29,18:31,Credit card,49.25,4.7619,2.46,6.6
+971-80-8557,A,Yangon,Member,Male,Sports and travel,63.84,7,22.34,469.22,2019-03-21,16:59,Cash,446.88,4.7619,22.34,4.5
+302-84-8982,A,Yangon,Normal,Male,Food and beverages,44.62,1,2.23,46.85,2019-01-17,18:21,Credit card,44.62,4.7619,2.23,5.7
+202-46-2143,A,Yangon,Member,Male,Electronic accessories,25.71,2,2.57,53.99,2019-03-10,19:29,Cash,51.42,4.7619,2.57,9.5
+775-49-3496,C,Naypyitaw,Normal,Male,Health and beauty,12.93,10,6.47,135.77,2019-01-06,10:24,Ewallet,129.3,4.7619,6.47,4.5
+420-41-4629,A,Yangon,Normal,Male,Health and beauty,33.65,4,6.73,141.33,2019-03-29,13:12,Ewallet,134.6,4.7619,6.73,5.2
+850-52-8863,C,Naypyitaw,Normal,Male,Electronic accessories,61.63,5,15.41,323.56,2019-02-14,19:34,Cash,308.15,4.7619,15.41,6.3
+664-23-3879,B,Mandalay,Member,Male,Health and beauty,84.41,4,16.88,354.52,2019-01-13,18:25,Ewallet,337.64,4.7619,16.88,8.1
+301-43-2252,C,Naypyitaw,Member,Female,Health and beauty,88.14,9,39.66,832.92,2019-02-02,16:34,Credit card,793.26,4.7619,39.66,4.4
+932-84-7637,A,Yangon,Member,Female,Sports and travel,25.33,7,8.87,186.18,2019-01-07,15:43,Credit card,177.31,4.7619,8.87,5.7
+583-93-3435,C,Naypyitaw,Normal,Male,Fashion accessories,75.14,1,3.76,78.9,2019-01-06,20:51,Credit card,75.14,4.7619,3.76,9.0
+977-47-3193,C,Naypyitaw,Normal,Female,Electronic accessories,18.0,4,3.6,75.6,2019-01-03,19:03,Credit card,72.0,4.7619,3.6,9.1
+778-40-3717,A,Yangon,Member,Male,Food and beverages,31.12,5,7.78,163.38,2019-02-18,18:25,Credit card,155.6,4.7619,7.78,8.8
+775-28-8921,C,Naypyitaw,Normal,Female,Fashion accessories,54.0,1,2.7,56.7,2019-02-14,19:59,Cash,54.0,4.7619,2.7,4.9
+164-43-7052,A,Yangon,Member,Female,Sports and travel,84.76,10,42.38,889.98,2019-01-05,13:28,Credit card,847.6,4.7619,42.38,9.3
+497-70-8448,B,Mandalay,Member,Female,Health and beauty,69.87,10,34.94,733.64,2019-03-02,18:15,Cash,698.7,4.7619,34.94,6.5
+820-76-5480,A,Yangon,Normal,Female,Electronic accessories,42.99,4,8.6,180.56,2019-02-16,12:27,Cash,171.96,4.7619,8.6,6.0
+701-93-2275,B,Mandalay,Normal,Male,Health and beauty,37.49,8,15.0,314.92,2019-01-23,19:21,Ewallet,299.92,4.7619,15.0,4.9
+515-55-6653,C,Naypyitaw,Normal,Male,Health and beauty,88.49,3,13.27,278.74,2019-02-23,16:08,Ewallet,265.47,4.7619,13.27,8.2
+242-66-3713,C,Naypyitaw,Member,Female,Electronic accessories,86.29,1,4.31,90.6,2019-01-22,14:09,Cash,86.29,4.7619,4.31,4.1
+253-33-3578,A,Yangon,Normal,Female,Sports and travel,14.25,3,2.14,44.89,2019-03-09,11:59,Cash,42.75,4.7619,2.14,4.3
+837-24-8889,B,Mandalay,Normal,Male,Fashion accessories,77.33,2,7.73,162.39,2019-01-07,19:35,Ewallet,154.66,4.7619,7.73,8.5
+953-62-1367,C,Naypyitaw,Member,Female,Food and beverages,42.33,6,12.7,266.68,2019-01-01,13:35,Credit card,253.98,4.7619,12.7,9.9
+237-90-9399,A,Yangon,Member,Female,Food and beverages,33.19,4,6.64,139.4,2019-01-17,15:07,Cash,132.76,4.7619,6.64,7.3
+629-61-1305,A,Yangon,Normal,Female,Fashion accessories,63.68,3,9.55,200.59,2019-03-12,17:45,Credit card,191.04,4.7619,9.55,9.4
+988-71-3794,B,Mandalay,Member,Male,Sports and travel,82.52,3,12.38,259.94,2019-01-23,15:33,Credit card,247.56,4.7619,12.38,5.8
+738-94-9369,A,Yangon,Normal,Female,Home and lifestyle,39.68,6,11.9,249.98,2019-03-24,15:40,Cash,238.08,4.7619,11.9,9.8
+710-85-2127,B,Mandalay,Member,Male,Electronic accessories,47.52,2,4.75,99.79,2019-02-17,20:29,Ewallet,95.04,4.7619,4.75,4.6
+307-76-9263,A,Yangon,Normal,Female,Sports and travel,31.3,10,15.65,328.65,2019-02-16,11:04,Ewallet,313.0,4.7619,15.65,9.6
+729-86-1639,B,Mandalay,Member,Female,Electronic accessories,21.15,1,1.06,22.21,2019-01-18,18:45,Ewallet,21.15,4.7619,1.06,4.6
+652-10-8069,C,Naypyitaw,Normal,Male,Health and beauty,91.03,10,45.52,955.82,2019-03-06,11:04,Credit card,910.3,4.7619,45.52,8.2
+539-39-8899,C,Naypyitaw,Normal,Male,Sports and travel,66.85,3,10.03,210.58,2019-03-09,10:49,Credit card,200.55,4.7619,10.03,8.3
+689-22-7971,C,Naypyitaw,Member,Male,Electronic accessories,62.76,5,15.69,329.49,2019-01-29,20:41,Ewallet,313.8,4.7619,15.69,9.7
+390-86-9908,A,Yangon,Normal,Male,Fashion accessories,62.88,2,6.29,132.05,2019-03-01,14:26,Credit card,125.76,4.7619,6.29,8.5
+908-10-9561,C,Naypyitaw,Member,Female,Electronic accessories,99.79,5,24.95,523.9,2019-01-15,10:12,Ewallet,498.95,4.7619,24.95,7.2
+923-50-7698,C,Naypyitaw,Normal,Female,Food and beverages,53.32,9,23.99,503.87,2019-02-20,10:02,Credit card,479.88,4.7619,23.99,6.4
+359-43-9783,C,Naypyitaw,Normal,Male,Sports and travel,62.47,8,24.99,524.75,2019-02-22,13:39,Credit card,499.76,4.7619,24.99,8.3
+873-36-7770,B,Mandalay,Normal,Female,Electronic accessories,67.74,3,10.16,213.38,2019-03-12,18:37,Credit card,203.22,4.7619,10.16,7.2
+359-49-6641,B,Mandalay,Normal,Female,Health and beauty,64.56,8,25.82,542.3,2019-01-10,11:16,Credit card,516.48,4.7619,25.82,7.2
+865-39-8317,A,Yangon,Member,Female,Fashion accessories,88.57,6,26.57,557.99,2019-03-02,13:05,Cash,531.42,4.7619,26.57,7.6
+920-80-1852,B,Mandalay,Member,Male,Health and beauty,29.96,1,1.5,31.46,2019-03-07,19:49,Ewallet,29.96,4.7619,1.5,7.6
+943-28-8727,A,Yangon,Normal,Female,Food and beverages,63.22,3,9.48,199.14,2019-01-31,17:26,Ewallet,189.66,4.7619,9.48,9.2
+181-87-1618,B,Mandalay,Normal,Male,Sports and travel,75.1,4,15.02,315.42,2019-02-16,12:22,Credit card,300.4,4.7619,15.02,4.3
+828-86-1941,B,Mandalay,Member,Male,Electronic accessories,22.87,4,4.57,96.05,2019-01-18,11:22,Ewallet,91.48,4.7619,4.57,9.7
+923-76-5685,C,Naypyitaw,Member,Female,Home and lifestyle,55.46,10,27.73,582.33,2019-01-21,20:06,Credit card,554.6,4.7619,27.73,6.0
+815-39-3776,C,Naypyitaw,Member,Male,Fashion accessories,83.42,9,37.54,788.32,2019-02-04,19:46,Ewallet,750.78,4.7619,37.54,8.8
+188-45-7544,A,Yangon,Normal,Male,Electronic accessories,19.97,10,9.98,209.68,2019-02-24,19:57,Ewallet,199.7,4.7619,9.98,6.4
+115-18-2477,C,Naypyitaw,Normal,Male,Fashion accessories,14.58,10,7.29,153.09,2019-03-24,20:53,Cash,145.8,4.7619,7.29,7.1
+720-34-8450,A,Yangon,Normal,Female,Fashion accessories,59.7,7,20.9,438.8,2019-01-19,18:49,Cash,417.9,4.7619,20.9,7.0
+209-81-2185,C,Naypyitaw,Normal,Male,Health and beauty,13.05,7,4.57,95.92,2019-03-02,18:57,Credit card,91.35,4.7619,4.57,9.0
+997-78-5098,B,Mandalay,Normal,Male,Sports and travel,34.95,9,15.73,330.28,2019-01-05,16:56,Ewallet,314.55,4.7619,15.73,9.6
+894-68-8548,B,Mandalay,Member,Male,Food and beverages,57.92,8,23.17,486.53,2019-02-27,19:27,Ewallet,463.36,4.7619,23.17,6.5
+748-38-4767,B,Mandalay,Normal,Male,Health and beauty,20.75,3,3.11,65.36,2019-01-09,17:13,Credit card,62.25,4.7619,3.11,9.0
+109-99-5314,C,Naypyitaw,Member,Male,Food and beverages,23.12,1,1.16,24.28,2019-01-21,20:32,Credit card,23.12,4.7619,1.16,5.3
+940-53-2245,C,Naypyitaw,Member,Male,Fashion accessories,24.69,4,4.94,103.7,2019-02-20,18:22,Ewallet,98.76,4.7619,4.94,7.8
+375-33-4115,C,Naypyitaw,Normal,Female,Fashion accessories,92.1,5,23.03,483.53,2019-01-14,20:54,Ewallet,460.5,4.7619,23.03,9.4
+311-39-4322,B,Mandalay,Member,Male,Food and beverages,84.62,3,12.69,266.55,2019-02-26,15:37,Ewallet,253.86,4.7619,12.69,7.8
+180-96-9071,A,Yangon,Member,Female,Health and beauty,72.14,6,21.64,454.48,2019-01-02,10:57,Cash,432.84,4.7619,21.64,7.5
+422-73-5501,C,Naypyitaw,Normal,Female,Health and beauty,80.33,2,8.03,168.69,2019-02-03,13:00,Credit card,160.66,4.7619,8.03,7.1
+507-38-3101,B,Mandalay,Member,Male,Electronic accessories,55.65,1,2.78,58.43,2019-02-08,15:20,Credit card,55.65,4.7619,2.78,5.5
+614-54-7450,A,Yangon,Member,Male,Health and beauty,57.48,9,25.87,543.19,2019-02-03,10:58,Credit card,517.32,4.7619,25.87,5.0
+571-50-1137,C,Naypyitaw,Member,Female,Electronic accessories,38.77,10,19.39,407.09,2019-01-27,16:32,Ewallet,387.7,4.7619,19.39,7.0
+470-88-5254,B,Mandalay,Member,Male,Fashion accessories,67.94,8,27.18,570.7,2019-03-26,13:17,Cash,543.52,4.7619,27.18,8.2
+451-56-4013,C,Naypyitaw,Normal,Male,Fashion accessories,12.25,3,1.84,38.59,2019-01-24,12:27,Credit card,36.75,4.7619,1.84,4.2
+473-61-5581,B,Mandalay,Normal,Female,Sports and travel,65.59,7,22.96,482.09,2019-03-02,11:44,Credit card,459.13,4.7619,22.96,7.1
+334-22-5422,C,Naypyitaw,Member,Male,Health and beauty,64.36,4,12.87,270.31,2019-02-05,15:02,Ewallet,257.44,4.7619,12.87,4.6
+919-29-8749,A,Yangon,Member,Female,Electronic accessories,68.95,1,3.45,72.4,2019-03-30,14:00,Ewallet,68.95,4.7619,3.45,7.3
+629-78-6172,C,Naypyitaw,Normal,Male,Fashion accessories,77.59,5,19.4,407.35,2019-03-15,14:32,Credit card,387.95,4.7619,19.4,7.7
+507-22-3676,A,Yangon,Member,Female,Home and lifestyle,72.71,9,32.72,687.11,2019-03-18,20:07,Cash,654.39,4.7619,32.72,9.6
+198-67-6483,C,Naypyitaw,Normal,Male,Electronic accessories,12.34,3,1.85,38.87,2019-03-16,13:04,Credit card,37.02,4.7619,1.85,5.2
+452-12-7746,B,Mandalay,Member,Male,Health and beauty,10.35,7,3.62,76.07,2019-02-09,19:20,Credit card,72.45,4.7619,3.62,5.0
+690-83-9821,A,Yangon,Member,Male,Electronic accessories,50.6,1,2.53,53.13,2019-02-05,19:46,Credit card,50.6,4.7619,2.53,9.4
+599-67-2284,C,Naypyitaw,Normal,Male,Electronic accessories,68.73,9,30.93,649.5,2019-01-12,19:17,Ewallet,618.57,4.7619,30.93,9.5
+755-53-7911,A,Yangon,Normal,Female,Food and beverages,17.99,4,3.6,75.56,2019-02-06,20:56,Cash,71.96,4.7619,3.6,9.7
+421-50-5773,A,Yangon,Normal,Male,Fashion accessories,47.01,9,21.15,444.24,2019-03-01,15:27,Cash,423.09,4.7619,21.15,8.5
+865-85-9535,B,Mandalay,Normal,Male,Food and beverages,12.84,2,1.28,26.96,2019-01-13,15:36,Ewallet,25.68,4.7619,1.28,5.4
+845-40-5122,A,Yangon,Member,Female,Food and beverages,69.94,1,3.5,73.44,2019-02-01,13:53,Ewallet,69.94,4.7619,3.5,8.9
+165-70-9985,A,Yangon,Member,Female,Home and lifestyle,54.36,4,10.87,228.31,2019-03-10,10:16,Credit card,217.44,4.7619,10.87,7.0
+206-43-3544,A,Yangon,Member,Male,Fashion accessories,27.77,4,5.55,116.63,2019-03-18,16:49,Ewallet,111.08,4.7619,5.55,9.4
+390-66-3071,C,Naypyitaw,Member,Female,Food and beverages,88.97,10,44.49,934.19,2019-03-27,13:13,Credit card,889.7,4.7619,44.49,9.6
+981-51-8801,B,Mandalay,Normal,Male,Sports and travel,61.41,2,6.14,128.96,2019-02-07,17:33,Ewallet,122.82,4.7619,6.14,6.1
+652-32-8480,C,Naypyitaw,Normal,Male,Health and beauty,35.97,7,12.59,264.38,2019-01-22,20:04,Cash,251.79,4.7619,12.59,7.0
+332-21-8239,C,Naypyitaw,Normal,Male,Electronic accessories,89.9,6,26.97,566.37,2019-02-26,17:31,Ewallet,539.4,4.7619,26.97,6.6
+110-10-9574,B,Mandalay,Member,Male,Fashion accessories,51.8,7,18.13,380.73,2019-01-19,12:49,Credit card,362.6,4.7619,18.13,5.2
+804-72-8816,A,Yangon,Normal,Female,Home and lifestyle,74.5,9,33.52,704.02,2019-03-09,20:34,Cash,670.5,4.7619,33.52,9.2
+336-10-9981,C,Naypyitaw,Normal,Female,Electronic accessories,36.19,9,16.29,342.0,2019-03-20,13:43,Credit card,325.71,4.7619,16.29,8.8
+504-41-3675,B,Mandalay,Normal,Male,Fashion accessories,69.81,2,6.98,146.6,2019-03-17,10:59,Ewallet,139.62,4.7619,6.98,6.5
+740-40-9464,B,Mandalay,Normal,Male,Sports and travel,83.25,4,16.65,349.65,2019-03-08,10:27,Credit card,333.0,4.7619,16.65,9.6
+522-34-2121,B,Mandalay,Member,Female,Fashion accessories,45.5,5,11.38,238.88,2019-02-20,15:06,Credit card,227.5,4.7619,11.38,5.4
+732-67-5458,B,Mandalay,Normal,Female,Fashion accessories,85.66,7,29.98,629.6,2019-02-05,20:23,Ewallet,599.62,4.7619,29.98,5.5
+647-12-4046,A,Yangon,Member,Male,Fashion accessories,54.24,6,16.27,341.71,2019-03-13,14:53,Credit card,325.44,4.7619,16.27,4.4
+844-11-4814,B,Mandalay,Member,Female,Food and beverages,61.73,4,12.35,259.27,2019-02-11,13:36,Ewallet,246.92,4.7619,12.35,6.7
+530-49-9165,B,Mandalay,Normal,Male,Home and lifestyle,45.88,5,11.47,240.87,2019-02-11,13:34,Ewallet,229.4,4.7619,11.47,7.0
+182-28-1918,B,Mandalay,Normal,Male,Food and beverages,52.49,8,21.0,440.92,2019-03-14,17:44,Cash,419.92,4.7619,21.0,6.0
+296-42-7251,A,Yangon,Member,Female,Health and beauty,82.05,6,24.61,516.91,2019-03-17,13:09,Credit card,492.3,4.7619,24.61,7.5
+494-66-5049,A,Yangon,Member,Female,Electronic accessories,35.68,8,14.27,299.71,2019-03-07,13:14,Ewallet,285.44,4.7619,14.27,8.0
+781-36-8746,C,Naypyitaw,Normal,Male,Health and beauty,32.96,5,8.24,173.04,2019-02-15,11:56,Ewallet,164.8,4.7619,8.24,6.3
+845-15-9534,C,Naypyitaw,Member,Male,Electronic accessories,88.82,3,13.32,279.78,2019-03-29,15:52,Cash,266.46,4.7619,13.32,5.0
+469-16-4568,A,Yangon,Member,Female,Sports and travel,83.77,6,25.13,527.75,2019-01-03,20:23,Cash,502.62,4.7619,25.13,9.2
+271-45-2960,A,Yangon,Normal,Female,Food and beverages,71.99,7,25.2,529.13,2019-02-17,10:23,Ewallet,503.93,4.7619,25.2,8.9
+902-98-8786,C,Naypyitaw,Member,Male,Home and lifestyle,73.86,1,3.69,77.55,2019-02-11,15:53,Ewallet,73.86,4.7619,3.69,5.4
+611-21-6544,A,Yangon,Member,Female,Electronic accessories,25.34,6,7.6,159.64,2019-02-27,18:58,Ewallet,152.04,4.7619,7.6,5.5
+649-23-3061,C,Naypyitaw,Normal,Female,Fashion accessories,32.47,9,14.61,306.84,2019-01-13,10:51,Credit card,292.23,4.7619,14.61,5.4
+874-54-8187,C,Naypyitaw,Member,Female,Home and lifestyle,55.29,6,16.59,348.33,2019-03-30,14:00,Cash,331.74,4.7619,16.59,7.3
+237-42-1646,C,Naypyitaw,Normal,Male,Sports and travel,56.11,10,28.06,589.16,2019-03-13,12:21,Credit card,561.1,4.7619,28.06,6.5
+601-34-4057,C,Naypyitaw,Normal,Male,Home and lifestyle,25.11,3,3.77,79.1,2019-03-07,19:47,Cash,75.33,4.7619,3.77,4.8
+981-80-3627,C,Naypyitaw,Member,Female,Electronic accessories,45.41,6,13.62,286.08,2019-03-21,19:00,Cash,272.46,4.7619,13.62,5.8
+475-68-1011,C,Naypyitaw,Normal,Female,Health and beauty,59.95,1,3.0,62.95,2019-01-30,16:16,Credit card,59.95,4.7619,3.0,6.8
+894-89-4912,B,Mandalay,Normal,Female,Sports and travel,26.34,1,1.32,27.66,2019-02-17,12:42,Credit card,26.34,4.7619,1.32,7.5
+294-77-9151,B,Mandalay,Member,Male,Fashion accessories,18.38,4,3.68,77.2,2019-03-17,15:10,Credit card,73.52,4.7619,3.68,8.6
+213-22-9572,B,Mandalay,Member,Female,Home and lifestyle,42.45,5,10.61,222.86,2019-03-11,11:12,Ewallet,212.25,4.7619,10.61,5.1
+994-14-4310,A,Yangon,Member,Male,Fashion accessories,54.73,10,27.36,574.66,2019-01-03,20:13,Ewallet,547.3,4.7619,27.36,8.3
+757-59-9026,C,Naypyitaw,Normal,Female,Electronic accessories,85.36,2,8.54,179.26,2019-01-08,16:52,Credit card,170.72,4.7619,8.54,8.8
+172-11-4419,C,Naypyitaw,Normal,Female,Electronic accessories,88.27,6,26.48,556.1,2019-03-04,15:40,Credit card,529.62,4.7619,26.48,7.2
+469-81-7814,A,Yangon,Normal,Female,Home and lifestyle,68.75,8,27.5,577.5,2019-03-23,16:06,Cash,550.0,4.7619,27.5,5.9
+141-19-5979,C,Naypyitaw,Member,Female,Health and beauty,16.52,6,4.96,104.08,2019-03-26,15:26,Ewallet,99.12,4.7619,4.96,8.1
+842-39-9710,A,Yangon,Normal,Female,Fashion accessories,85.7,9,38.57,809.87,2019-03-30,13:09,Credit card,771.3,4.7619,38.57,8.8
+683-90-3931,A,Yangon,Normal,Female,Home and lifestyle,89.87,2,8.99,188.73,2019-01-05,12:45,Credit card,179.74,4.7619,8.99,6.1
+790-68-7997,B,Mandalay,Member,Female,Home and lifestyle,68.37,6,20.51,430.73,2019-02-15,11:15,Credit card,410.22,4.7619,20.51,4.8
+616-53-3591,B,Mandalay,Normal,Male,Health and beauty,20.53,8,8.21,172.45,2019-01-10,11:38,Credit card,164.24,4.7619,8.21,6.1
+965-57-7755,B,Mandalay,Normal,Male,Sports and travel,29.5,8,11.8,247.8,2019-03-03,12:41,Credit card,236.0,4.7619,11.8,7.2
+319-58-5162,C,Naypyitaw,Normal,Male,Electronic accessories,94.15,5,23.54,494.29,2019-02-04,15:50,Cash,470.75,4.7619,23.54,4.5
+843-14-5660,A,Yangon,Member,Female,Health and beauty,76.58,3,11.49,241.23,2019-03-29,18:50,Cash,229.74,4.7619,11.49,7.5
+407-38-4519,A,Yangon,Normal,Female,Home and lifestyle,66.41,9,29.88,627.57,2019-02-01,15:40,Credit card,597.69,4.7619,29.88,8.6
+666-75-3534,B,Mandalay,Member,Female,Electronic accessories,99.84,1,4.99,104.83,2019-02-13,16:03,Ewallet,99.84,4.7619,4.99,7.6
+371-56-5093,A,Yangon,Member,Male,Home and lifestyle,20.71,3,3.11,65.24,2019-01-22,17:19,Ewallet,62.13,4.7619,3.11,8.4
+509-82-4562,C,Naypyitaw,Member,Male,Home and lifestyle,26.54,10,13.27,278.67,2019-01-15,10:02,Ewallet,265.4,4.7619,13.27,9.2
+945-98-2562,B,Mandalay,Normal,Female,Home and lifestyle,72.42,5,18.11,380.21,2019-01-04,14:01,Credit card,362.1,4.7619,18.11,7.4
+180-17-6478,B,Mandalay,Normal,Male,Electronic accessories,35.43,8,14.17,297.61,2019-02-23,12:26,Ewallet,283.44,4.7619,14.17,9.5
+865-93-1187,A,Yangon,Normal,Female,Fashion accessories,35.9,7,12.56,263.86,2019-03-02,16:03,Ewallet,251.3,4.7619,12.56,9.7
+652-82-3450,B,Mandalay,Normal,Female,Food and beverages,98.27,10,49.13,1031.83,2019-03-07,10:27,Credit card,982.7,4.7619,49.13,5.3
+502-67-9269,C,Naypyitaw,Member,Female,Electronic accessories,83.13,6,24.94,523.72,2019-03-07,11:13,Cash,498.78,4.7619,24.94,6.7
+235-53-2352,A,Yangon,Normal,Female,Sports and travel,51.65,3,7.75,162.7,2019-03-15,18:41,Cash,154.95,4.7619,7.75,7.9
+508-74-8118,A,Yangon,Member,Female,Electronic accessories,68.48,5,17.12,359.52,2019-01-25,15:22,Ewallet,342.4,4.7619,17.12,4.3
+504-93-4212,B,Mandalay,Member,Female,Food and beverages,80.82,4,16.16,339.44,2019-02-08,15:26,Cash,323.28,4.7619,16.16,5.5
+801-83-2467,B,Mandalay,Member,Male,Electronic accessories,28.85,4,5.77,121.17,2019-02-22,19:13,Cash,115.4,4.7619,5.77,4.4
+428-54-1396,A,Yangon,Normal,Female,Health and beauty,79.08,8,31.63,664.27,2019-02-03,16:22,Credit card,632.64,4.7619,31.63,6.6
+738-28-8216,B,Mandalay,Member,Female,Fashion accessories,83.35,5,20.84,437.59,2019-01-29,15:45,Cash,416.75,4.7619,20.84,9.6
+875-20-2841,A,Yangon,Member,Female,Health and beauty,69.48,10,34.74,729.54,2019-02-08,12:44,Ewallet,694.8,4.7619,34.74,6.7
+114-53-2823,B,Mandalay,Normal,Male,Electronic accessories,47.3,7,16.55,347.65,2019-02-16,12:19,Cash,331.1,4.7619,16.55,4.6
+857-78-4471,A,Yangon,Member,Male,Sports and travel,47.34,9,21.3,447.36,2019-01-12,19:24,Credit card,426.06,4.7619,21.3,7.3
+244-98-1301,C,Naypyitaw,Normal,Female,Fashion accessories,93.76,3,14.06,295.34,2019-01-04,18:37,Ewallet,281.28,4.7619,14.06,6.7
+305-99-5444,B,Mandalay,Member,Male,Sports and travel,11.82,5,2.96,62.06,2019-01-23,20:07,Ewallet,59.1,4.7619,2.96,5.3
+497-94-5445,A,Yangon,Normal,Female,Food and beverages,34.71,2,3.47,72.89,2019-02-05,13:31,Credit card,69.42,4.7619,3.47,4.0
+336-58-9331,B,Mandalay,Member,Male,Electronic accessories,24.57,2,2.46,51.6,2019-01-09,13:32,Credit card,49.14,4.7619,2.46,6.0
+190-33-4258,C,Naypyitaw,Normal,Female,Food and beverages,59.36,4,11.87,249.31,2019-01-20,14:01,Credit card,237.44,4.7619,11.87,9.6
+441-72-7445,B,Mandalay,Member,Female,Fashion accessories,19.75,8,7.9,165.9,2019-01-12,12:08,Cash,158.0,4.7619,7.9,9.9
+740-48-4869,B,Mandalay,Normal,Female,Sports and travel,65.59,7,22.96,482.09,2019-02-24,15:59,Cash,459.13,4.7619,22.96,4.5
+668-45-4695,A,Yangon,Member,Male,Health and beauty,97.71,5,24.43,512.98,2019-01-19,19:37,Credit card,488.55,4.7619,24.43,6.5
+189-58-9531,A,Yangon,Member,Male,Fashion accessories,44.56,5,11.14,233.94,2019-03-24,13:08,Ewallet,222.8,4.7619,11.14,10.0
+419-87-6395,B,Mandalay,Normal,Female,Fashion accessories,44.12,7,15.44,324.28,2019-02-27,13:58,Ewallet,308.84,4.7619,15.44,4.3
+654-97-4314,C,Naypyitaw,Member,Male,Home and lifestyle,93.06,4,18.61,390.85,2019-02-20,16:42,Credit card,372.24,4.7619,18.61,4.9
+540-28-3589,A,Yangon,Normal,Female,Sports and travel,58.0,2,5.8,121.8,2019-03-01,11:27,Credit card,116.0,4.7619,5.8,4.9
+288-50-3384,A,Yangon,Member,Male,Health and beauty,31.97,3,4.8,100.71,2019-03-18,19:02,Cash,95.91,4.7619,4.8,8.3
+410-66-5485,B,Mandalay,Member,Female,Food and beverages,99.95,6,29.99,629.69,2019-01-01,19:09,Ewallet,599.7,4.7619,29.99,8.0
+880-88-5372,A,Yangon,Member,Female,Fashion accessories,15.4,2,1.54,32.34,2019-02-22,12:41,Ewallet,30.8,4.7619,1.54,7.5
+181-98-8808,B,Mandalay,Member,Male,Home and lifestyle,42.87,4,8.57,180.05,2019-03-04,15:35,Cash,171.48,4.7619,8.57,5.2
+972-59-9051,A,Yangon,Normal,Female,Food and beverages,60.68,8,24.27,509.71,2019-03-20,20:40,Ewallet,485.44,4.7619,24.27,6.8
+518-11-5421,A,Yangon,Normal,Female,Home and lifestyle,38.94,8,15.58,327.1,2019-01-08,20:14,Ewallet,311.52,4.7619,15.58,4.1
+167-32-8197,A,Yangon,Normal,Male,Health and beauty,98.8,9,44.46,933.66,2019-01-20,11:48,Ewallet,889.2,4.7619,44.46,5.0
+514-15-7232,B,Mandalay,Normal,Male,Sports and travel,35.52,8,14.21,298.37,2019-02-07,11:19,Credit card,284.16,4.7619,14.21,8.8
+708-78-9605,C,Naypyitaw,Member,Female,Electronic accessories,96.19,7,33.67,707.0,2019-03-19,20:09,Ewallet,673.33,4.7619,33.67,8.7
+631-78-7481,A,Yangon,Member,Male,Electronic accessories,23.32,5,5.83,122.43,2019-03-23,18:31,Credit card,116.6,4.7619,5.83,6.0
+294-47-8201,A,Yangon,Normal,Male,Home and lifestyle,24.13,6,7.24,152.02,2019-01-02,13:14,Cash,144.78,4.7619,7.24,9.5
+270-64-5823,B,Mandalay,Member,Female,Electronic accessories,81.75,7,28.61,600.86,2019-03-28,20:06,Credit card,572.25,4.7619,28.61,7.6
+192-74-2854,B,Mandalay,Member,Female,Electronic accessories,33.14,10,16.57,347.97,2019-02-18,13:19,Cash,331.4,4.7619,16.57,5.7
+125-32-8433,B,Mandalay,Member,Male,Food and beverages,61.65,10,30.83,647.33,2019-01-17,12:28,Cash,616.5,4.7619,30.83,7.9
+764-30-3024,C,Naypyitaw,Member,Female,Home and lifestyle,21.54,3,3.23,67.85,2019-03-24,20:30,Credit card,64.62,4.7619,3.23,8.9
+187-77-7292,B,Mandalay,Member,Male,Sports and travel,68.85,7,24.1,506.05,2019-03-05,12:42,Ewallet,481.95,4.7619,24.1,9.3
+443-82-3459,A,Yangon,Member,Female,Food and beverages,65.22,9,29.35,616.33,2019-01-25,18:05,Credit card,586.98,4.7619,29.35,7.6
+529-49-6071,A,Yangon,Normal,Male,Sports and travel,15.97,8,6.39,134.15,2019-01-22,15:03,Ewallet,127.76,4.7619,6.39,7.3
+307-10-5146,A,Yangon,Member,Male,Electronic accessories,24.43,3,3.66,76.95,2019-02-24,16:47,Cash,73.29,4.7619,3.66,8.9
+926-10-9084,C,Naypyitaw,Member,Female,Sports and travel,37.86,10,18.93,397.53,2019-02-18,19:33,Cash,378.6,4.7619,18.93,6.8
+519-66-2300,B,Mandalay,Member,Female,Health and beauty,68.96,2,6.9,144.82,2019-01-19,19:58,Cash,137.92,4.7619,6.9,4.6
+743-81-4401,C,Naypyitaw,Member,Female,Food and beverages,84.63,7,29.62,622.03,2019-02-22,15:14,Credit card,592.41,4.7619,29.62,8.5
+137-28-1531,B,Mandalay,Normal,Male,Health and beauty,17.6,4,3.52,73.92,2019-03-10,17:35,Ewallet,70.4,4.7619,3.52,4.7
+526-32-3643,A,Yangon,Normal,Female,Health and beauty,17.16,8,6.86,144.14,2019-03-08,12:17,Credit card,137.28,4.7619,6.86,9.3
+468-14-2525,C,Naypyitaw,Normal,Male,Electronic accessories,78.59,5,19.65,412.6,2019-03-04,15:16,Cash,392.95,4.7619,19.65,8.3
+876-64-2063,A,Yangon,Normal,Male,Food and beverages,95.33,3,14.3,300.29,2019-01-09,16:19,Credit card,285.99,4.7619,14.3,5.4
+437-77-7779,B,Mandalay,Member,Female,Sports and travel,45.39,4,9.08,190.64,2019-03-08,16:28,Ewallet,181.56,4.7619,9.08,7.4
+847-90-9666,C,Naypyitaw,Member,Male,Home and lifestyle,38.27,5,9.57,200.92,2019-01-13,14:16,Credit card,191.35,4.7619,9.57,9.2
+394-64-6185,C,Naypyitaw,Normal,Male,Health and beauty,64.22,7,22.48,472.02,2019-02-03,15:47,Credit card,449.54,4.7619,22.48,4.4
+608-76-9154,C,Naypyitaw,Normal,Female,Health and beauty,32.85,4,6.57,137.97,2019-01-21,11:59,Ewallet,131.4,4.7619,6.57,8.2
+397-34-1025,C,Naypyitaw,Member,Female,Electronic accessories,65.6,10,32.8,688.8,2019-01-01,13:11,Ewallet,656.0,4.7619,32.8,7.8
+968-36-7793,C,Naypyitaw,Normal,Female,Fashion accessories,44.17,3,6.63,139.14,2019-03-24,17:45,Credit card,132.51,4.7619,6.63,6.7
+317-11-4296,C,Naypyitaw,Normal,Male,Home and lifestyle,77.46,3,11.62,244.0,2019-03-28,11:27,Cash,232.38,4.7619,11.62,7.9
+618-80-6307,B,Mandalay,Member,Female,Home and lifestyle,92.68,8,37.07,778.51,2019-01-23,12:53,Cash,741.44,4.7619,37.07,4.6
+841-82-1477,B,Mandalay,Member,Female,Fashion accessories,68.36,1,3.42,71.78,2019-03-11,16:36,Cash,68.36,4.7619,3.42,7.0
+590-70-1582,C,Naypyitaw,Member,Male,Food and beverages,65.56,2,6.56,137.68,2019-01-14,19:12,Cash,131.12,4.7619,6.56,5.6
+443-69-7782,C,Naypyitaw,Member,Male,Sports and travel,63.8,9,28.71,602.91,2019-02-09,11:14,Credit card,574.2,4.7619,28.71,9.3
+668-78-1306,B,Mandalay,Member,Male,Home and lifestyle,43.65,1,2.18,45.83,2019-02-09,20:24,Cash,43.65,4.7619,2.18,5.1
+252-45-1510,A,Yangon,Normal,Male,Sports and travel,75.85,1,3.79,79.64,2019-02-09,13:00,Ewallet,75.85,4.7619,3.79,9.8
+720-59-4070,C,Naypyitaw,Member,Male,Home and lifestyle,83.42,6,25.03,525.55,2019-03-06,11:52,Cash,500.52,4.7619,25.03,9.4
+132-44-7780,C,Naypyitaw,Member,Male,Health and beauty,40.37,1,2.02,42.39,2019-02-24,10:36,Cash,40.37,4.7619,2.02,5.6
+949-48-4541,B,Mandalay,Normal,Female,Food and beverages,29.98,3,4.5,94.44,2019-01-11,12:39,Ewallet,89.94,4.7619,4.5,8.7
+194-66-9290,A,Yangon,Member,Male,Health and beauty,78.49,6,23.55,494.49,2019-01-29,20:12,Ewallet,470.94,4.7619,23.55,6.7
+448-71-9579,A,Yangon,Normal,Male,Food and beverages,59.21,8,23.68,497.36,2019-03-23,14:52,Ewallet,473.68,4.7619,23.68,9.5
+792-26-4361,C,Naypyitaw,Member,Male,Electronic accessories,86.52,4,17.3,363.38,2019-03-27,11:27,Credit card,346.08,4.7619,17.3,4.3
+104-49-1721,A,Yangon,Member,Male,Electronic accessories,17.52,4,3.5,73.58,2019-02-04,16:15,Ewallet,70.08,4.7619,3.5,5.0
+633-94-6119,A,Yangon,Member,Male,Sports and travel,95.79,3,14.37,301.74,2019-01-18,10:57,Ewallet,287.37,4.7619,14.37,8.6
+305-34-5695,B,Mandalay,Normal,Male,Home and lifestyle,67.69,1,3.38,71.07,2019-03-02,16:19,Credit card,67.69,4.7619,3.38,7.9
+379-29-3580,A,Yangon,Normal,Female,Food and beverages,26.8,1,1.34,28.14,2019-03-25,13:18,Credit card,26.8,4.7619,1.34,5.5
+626-23-4384,C,Naypyitaw,Normal,Male,Fashion accessories,74.0,6,22.2,466.2,2019-02-28,10:27,Credit card,444.0,4.7619,22.2,7.8
+687-41-3806,B,Mandalay,Member,Male,Sports and travel,24.35,8,9.74,204.54,2019-03-01,18:16,Cash,194.8,4.7619,9.74,5.6
+554-16-3131,C,Naypyitaw,Member,Male,Health and beauty,24.6,10,12.3,258.3,2019-01-30,18:19,Ewallet,246.0,4.7619,12.3,6.7
+492-16-2410,A,Yangon,Normal,Male,Food and beverages,27.14,7,9.5,199.48,2019-01-18,13:32,Credit card,189.98,4.7619,9.5,4.8
+744-98-8304,C,Naypyitaw,Normal,Male,Fashion accessories,72.0,8,28.8,604.8,2019-03-26,11:25,Ewallet,576.0,4.7619,28.8,9.4
+876-95-9740,C,Naypyitaw,Member,Male,Sports and travel,18.85,7,6.6,138.55,2019-01-04,13:43,Ewallet,131.95,4.7619,6.6,8.6
+579-22-8464,C,Naypyitaw,Normal,Male,Electronic accessories,85.88,6,25.76,541.04,2019-01-06,10:46,Ewallet,515.28,4.7619,25.76,6.3
+981-88-5227,A,Yangon,Normal,Male,Fashion accessories,37.3,6,11.19,234.99,2019-01-16,15:59,Credit card,223.8,4.7619,11.19,4.4
+907-51-8426,B,Mandalay,Normal,Female,Food and beverages,84.43,5,21.11,443.26,2019-02-26,10:44,Ewallet,422.15,4.7619,21.11,8.3
+590-69-3798,B,Mandalay,Normal,Male,Sports and travel,87.26,3,13.09,274.87,2019-01-17,13:00,Ewallet,261.78,4.7619,13.09,7.6
+205-61-2752,C,Naypyitaw,Normal,Female,Home and lifestyle,41.85,9,18.83,395.48,2019-01-12,14:11,Credit card,376.65,4.7619,18.83,6.0
+510-85-7773,B,Mandalay,Member,Female,Sports and travel,16.32,9,7.34,154.22,2019-01-06,18:54,Cash,146.88,4.7619,7.34,5.9
+167-53-4411,B,Mandalay,Normal,Male,Sports and travel,98.4,2,9.84,206.64,2019-03-27,20:08,Cash,196.8,4.7619,9.84,8.3
+810-40-3835,C,Naypyitaw,Member,Male,Food and beverages,64.07,1,3.2,67.27,2019-03-03,12:05,Credit card,64.07,4.7619,3.2,5.1
+433-81-2599,B,Mandalay,Normal,Female,Fashion accessories,16.9,9,7.61,159.71,2019-02-23,13:59,Cash,152.1,4.7619,7.61,8.0
+712-23-7208,A,Yangon,Normal,Male,Sports and travel,73.97,6,22.19,466.01,2019-03-29,15:40,Ewallet,443.82,4.7619,22.19,4.2
+322-27-1003,A,Yangon,Member,Female,Electronic accessories,88.03,8,35.21,739.45,2019-02-02,17:00,Cash,704.24,4.7619,35.21,7.0
+730-83-8326,B,Mandalay,Member,Female,Home and lifestyle,94.33,8,37.73,792.37,2019-01-23,18:29,Cash,754.64,4.7619,37.73,5.0
+683-96-5989,B,Mandalay,Normal,Male,Health and beauty,15.19,10,7.6,159.5,2019-01-08,20:43,Credit card,151.9,4.7619,7.6,9.2
+726-75-7622,A,Yangon,Member,Male,Food and beverages,22.9,6,6.87,144.27,2019-01-26,13:11,Credit card,137.4,4.7619,6.87,4.2
+100-81-6885,A,Yangon,Member,Male,Health and beauty,59.81,5,14.95,314.0,2019-03-04,12:38,Ewallet,299.05,4.7619,14.95,6.3
+819-85-7459,B,Mandalay,Normal,Male,Electronic accessories,59.95,6,17.99,377.69,2019-01-09,16:09,Cash,359.7,4.7619,17.99,9.6
+316-94-3841,C,Naypyitaw,Normal,Female,Fashion accessories,78.54,4,15.71,329.87,2019-03-24,18:55,Cash,314.16,4.7619,15.71,7.9
+960-63-3527,B,Mandalay,Normal,Female,Food and beverages,93.54,9,42.09,883.95,2019-02-07,10:00,Ewallet,841.86,4.7619,42.09,4.4
+116-28-8974,C,Naypyitaw,Normal,Female,Food and beverages,19.85,10,9.93,208.43,2019-01-09,16:21,Credit card,198.5,4.7619,9.93,8.2
+980-68-7974,B,Mandalay,Member,Male,Electronic accessories,81.16,10,40.58,852.18,2019-02-22,17:08,Credit card,811.6,4.7619,40.58,8.5
+493-55-4698,B,Mandalay,Member,Male,Sports and travel,41.93,7,14.68,308.19,2019-01-02,18:16,Credit card,293.51,4.7619,14.68,6.0
+967-40-9220,B,Mandalay,Normal,Male,Health and beauty,34.68,6,10.4,218.48,2019-03-14,10:45,Credit card,208.08,4.7619,10.4,8.2
+134-14-8917,B,Mandalay,Normal,Female,Sports and travel,22.51,8,9.0,189.08,2019-03-13,20:40,Credit card,180.08,4.7619,9.0,5.2
+245-77-5578,A,Yangon,Normal,Female,Sports and travel,68.33,4,13.67,286.99,2019-02-13,11:26,Credit card,273.32,4.7619,13.67,4.7
+351-70-2279,A,Yangon,Normal,Female,Health and beauty,56.65,4,11.33,237.93,2019-01-09,15:09,Credit card,226.6,4.7619,11.33,4.8
+580-68-9399,A,Yangon,Normal,Male,Electronic accessories,95.87,3,14.38,301.99,2019-01-26,12:21,Cash,287.61,4.7619,14.38,5.9
+271-14-5981,B,Mandalay,Normal,Female,Sports and travel,90.84,10,45.42,953.82,2019-02-20,17:55,Credit card,908.4,4.7619,45.42,5.8
+686-16-5780,A,Yangon,Member,Male,Electronic accessories,20.34,9,9.15,192.21,2019-02-19,13:20,Ewallet,183.06,4.7619,9.15,8.8
+178-45-5129,C,Naypyitaw,Member,Male,Fashion accessories,89.15,4,17.83,374.43,2019-02-12,11:58,Cash,356.6,4.7619,17.83,7.3
+859-24-3860,A,Yangon,Member,Male,Electronic accessories,34.38,10,17.19,360.99,2019-02-13,17:02,Ewallet,343.8,4.7619,17.19,8.8
+901-99-4869,B,Mandalay,Normal,Female,Home and lifestyle,19.13,9,8.61,180.78,2019-01-28,13:33,Ewallet,172.17,4.7619,8.61,4.3
+186-28-3525,B,Mandalay,Normal,Male,Home and lifestyle,17.14,2,1.71,35.99,2019-03-03,13:04,Ewallet,34.28,4.7619,1.71,6.9
+550-91-3740,C,Naypyitaw,Member,Male,Food and beverages,40.48,1,2.02,42.5,2019-01-21,15:11,Cash,40.48,4.7619,2.02,8.6
+153-31-8602,A,Yangon,Normal,Male,Fashion accessories,95.64,4,19.13,401.69,2019-01-13,20:57,Credit card,382.56,4.7619,19.13,7.6
+339-58-7390,C,Naypyitaw,Normal,Male,Food and beverages,67.75,7,23.71,497.96,2019-03-05,16:42,Cash,474.25,4.7619,23.71,8.9
+395-67-7258,A,Yangon,Normal,Female,Food and beverages,53.51,5,13.38,280.93,2019-02-17,11:19,Credit card,267.55,4.7619,13.38,4.6
+462-65-5466,C,Naypyitaw,Normal,Male,Fashion accessories,69.82,5,17.45,366.55,2019-01-03,10:16,Ewallet,349.1,4.7619,17.45,4.6
+770-84-7408,B,Mandalay,Normal,Female,Home and lifestyle,27.17,9,12.23,256.76,2019-02-26,10:37,Credit card,244.53,4.7619,12.23,6.5
+632-53-3947,A,Yangon,Normal,Female,Sports and travel,18.12,2,1.81,38.05,2019-02-08,15:21,Ewallet,36.24,4.7619,1.81,8.3
+521-22-9605,A,Yangon,Member,Male,Electronic accessories,62.11,6,18.63,391.29,2019-02-13,12:29,Credit card,372.66,4.7619,18.63,9.8
+357-34-1557,B,Mandalay,Member,Female,Food and beverages,78.07,10,39.03,819.73,2019-02-14,19:28,Credit card,780.7,4.7619,39.03,4.2
+955-37-2995,C,Naypyitaw,Member,Female,Health and beauty,94.83,5,23.71,497.86,2019-01-29,14:15,Ewallet,474.15,4.7619,23.71,10.0
+772-92-4027,B,Mandalay,Member,Female,Fashion accessories,74.68,4,14.94,313.66,2019-01-05,20:03,Cash,298.72,4.7619,14.94,4.2
+177-91-8429,C,Naypyitaw,Normal,Male,Home and lifestyle,63.97,4,12.79,268.67,2019-01-07,11:56,Credit card,255.88,4.7619,12.79,9.6
+363-30-2212,B,Mandalay,Normal,Female,Electronic accessories,59.14,8,23.66,496.78,2019-02-24,14:17,Cash,473.12,4.7619,23.66,4.4
+364-43-3915,A,Yangon,Normal,Female,Electronic accessories,76.37,9,34.37,721.7,2019-01-10,11:05,Ewallet,687.33,4.7619,34.37,5.9
+502-32-9061,C,Naypyitaw,Member,Female,Sports and travel,11.12,10,5.56,116.76,2019-02-08,18:42,Cash,111.2,4.7619,5.56,8.8
+728-92-2740,A,Yangon,Normal,Male,Food and beverages,64.39,3,9.66,202.83,2019-03-17,20:24,Ewallet,193.17,4.7619,9.66,9.1
+685-42-8305,A,Yangon,Member,Male,Food and beverages,55.58,6,16.67,350.15,2019-01-20,10:56,Credit card,333.48,4.7619,16.67,5.6
+138-95-7397,A,Yangon,Normal,Female,Home and lifestyle,12.36,1,0.62,12.98,2019-01-22,14:22,Cash,12.36,4.7619,0.62,6.1
+103-75-9039,C,Naypyitaw,Normal,Male,Electronic accessories,57.22,6,17.17,360.49,2019-03-20,18:17,Credit card,343.32,4.7619,17.17,7.1
+653-38-1054,A,Yangon,Normal,Male,Food and beverages,40.61,8,16.24,341.12,2019-03-15,14:09,Credit card,324.88,4.7619,16.24,4.6
+441-97-5961,B,Mandalay,Normal,Female,Sports and travel,55.27,5,13.82,290.17,2019-03-01,19:47,Credit card,276.35,4.7619,13.82,7.5
+474-78-6571,A,Yangon,Member,Male,Home and lifestyle,79.65,4,15.93,334.53,2019-02-04,19:01,Cash,318.6,4.7619,15.93,4.7
+307-32-1644,C,Naypyitaw,Normal,Female,Fashion accessories,13.49,1,0.67,14.16,2019-01-30,12:29,Cash,13.49,4.7619,0.67,6.1
+745-98-6886,A,Yangon,Normal,Female,Health and beauty,60.45,10,30.23,634.73,2019-02-12,16:40,Cash,604.5,4.7619,30.23,8.0
+294-27-1584,C,Naypyitaw,Member,Female,Home and lifestyle,38.63,2,3.86,81.12,2019-01-31,13:35,Credit card,77.26,4.7619,3.86,7.6
+600-59-2032,A,Yangon,Normal,Male,Sports and travel,38.32,7,13.41,281.65,2019-01-30,16:41,Cash,268.24,4.7619,13.41,7.9
+137-53-1918,A,Yangon,Normal,Female,Electronic accessories,22.15,4,4.43,93.03,2019-02-09,10:53,Ewallet,88.6,4.7619,4.43,4.2
+783-76-8509,C,Naypyitaw,Member,Female,Health and beauty,86.96,1,4.35,91.31,2019-01-15,14:30,Ewallet,86.96,4.7619,4.35,6.5
+244-72-1312,C,Naypyitaw,Normal,Female,Fashion accessories,10.91,7,3.82,80.19,2019-03-23,15:27,Credit card,76.37,4.7619,3.82,9.7
+114-32-1818,A,Yangon,Normal,Female,Electronic accessories,35.81,2,3.58,75.2,2019-03-19,15:55,Ewallet,71.62,4.7619,3.58,7.3
+165-23-2870,C,Naypyitaw,Normal,Female,Food and beverages,28.24,6,8.47,177.91,2019-03-02,20:32,Ewallet,169.44,4.7619,8.47,9.7
+445-96-7586,B,Mandalay,Normal,Female,Health and beauty,49.53,2,4.95,104.01,2019-01-24,19:08,Credit card,99.06,4.7619,4.95,8.2
+240-51-4493,C,Naypyitaw,Member,Female,Fashion accessories,97.67,7,34.18,717.87,2019-01-03,12:44,Ewallet,683.69,4.7619,34.18,9.6
+244-63-3753,B,Mandalay,Normal,Female,Electronic accessories,16.73,8,6.69,140.53,2019-01-10,10:41,Credit card,133.84,4.7619,6.69,7.9
+236-22-7162,A,Yangon,Member,Female,Health and beauty,16.19,6,4.86,102.0,2019-03-16,14:31,Ewallet,97.14,4.7619,4.86,9.4
+107-32-2460,A,Yangon,Normal,Male,Home and lifestyle,89.02,9,40.06,841.24,2019-03-14,14:30,Cash,801.18,4.7619,40.06,5.5
+229-36-3344,C,Naypyitaw,Normal,Male,Electronic accessories,55.54,8,22.22,466.54,2019-01-09,18:39,Ewallet,444.32,4.7619,22.22,4.8
+808-14-3949,C,Naypyitaw,Normal,Female,Sports and travel,56.01,6,16.8,352.86,2019-01-05,15:17,Cash,336.06,4.7619,16.8,5.4
+528-10-4860,B,Mandalay,Member,Female,Health and beauty,65.8,1,3.29,69.09,2019-03-12,17:03,Ewallet,65.8,4.7619,3.29,9.1
+470-79-9315,C,Naypyitaw,Member,Male,Home and lifestyle,87.47,5,21.87,459.22,2019-01-31,13:39,Credit card,437.35,4.7619,21.87,6.4
+383-16-4173,A,Yangon,Member,Female,Home and lifestyle,23.88,4,4.78,100.3,2019-02-17,17:05,Cash,95.52,4.7619,4.78,9.3
+280-30-1706,B,Mandalay,Member,Male,Fashion accessories,93.19,5,23.3,489.25,2019-03-15,17:33,Cash,465.95,4.7619,23.3,7.3
+442-88-8424,B,Mandalay,Member,Female,Home and lifestyle,98.61,5,24.65,517.7,2019-01-23,18:04,Credit card,493.05,4.7619,24.65,7.4
+261-13-8947,A,Yangon,Member,Female,Health and beauty,39.59,5,9.9,207.85,2019-01-29,14:00,Credit card,197.95,4.7619,9.9,7.6
+706-84-6340,B,Mandalay,Normal,Female,Home and lifestyle,33.76,8,13.5,283.58,2019-01-17,10:02,Cash,270.08,4.7619,13.5,6.2
+897-24-6343,A,Yangon,Member,Female,Fashion accessories,89.11,2,8.91,187.13,2019-01-30,10:40,Cash,178.22,4.7619,8.91,8.5
+484-38-2204,A,Yangon,Normal,Male,Food and beverages,39.53,10,19.77,415.07,2019-03-15,10:41,Cash,395.3,4.7619,19.77,7.4
+321-88-8454,A,Yangon,Member,Male,Electronic accessories,10.09,1,0.5,10.59,2019-01-04,11:59,Cash,10.09,4.7619,0.5,8.7
+298-90-6875,C,Naypyitaw,Normal,Female,Fashion accessories,94.38,2,9.44,198.2,2019-03-22,10:01,Ewallet,188.76,4.7619,9.44,8.8
+682-17-5597,C,Naypyitaw,Member,Female,Health and beauty,50.6,5,12.65,265.65,2019-03-12,13:00,Cash,253.0,4.7619,12.65,5.7
+275-53-4602,B,Mandalay,Normal,Female,Home and lifestyle,77.62,1,3.88,81.5,2019-03-12,10:37,Credit card,77.62,4.7619,3.88,5.8
+274-83-4763,C,Naypyitaw,Member,Male,Health and beauty,37.93,8,15.17,318.61,2019-03-28,18:26,Cash,303.44,4.7619,15.17,6.7
+705-70-8581,A,Yangon,Normal,Female,Home and lifestyle,59.71,5,14.93,313.48,2019-02-06,14:33,Credit card,298.55,4.7619,14.93,6.6
+353-51-8114,A,Yangon,Member,Female,Health and beauty,84.4,5,21.1,443.1,2019-03-22,11:55,Ewallet,422.0,4.7619,21.1,7.4
+145-15-8711,B,Mandalay,Member,Male,Sports and travel,49.79,4,9.96,209.12,2019-03-04,10:50,Cash,199.16,4.7619,9.96,7.4
+941-22-8412,C,Naypyitaw,Normal,Female,Food and beverages,73.0,2,7.3,153.3,2019-03-08,12:40,Ewallet,146.0,4.7619,7.3,8.5
+849-62-4571,C,Naypyitaw,Member,Male,Fashion accessories,28.78,7,10.07,211.53,2019-02-14,13:35,Credit card,201.46,4.7619,10.07,4.0
+116-71-5994,A,Yangon,Member,Male,Health and beauty,87.04,6,26.11,548.35,2019-02-24,14:07,Credit card,522.24,4.7619,26.11,8.9
+124-68-8598,C,Naypyitaw,Member,Male,Fashion accessories,74.54,8,29.82,626.14,2019-03-09,13:23,Cash,596.32,4.7619,29.82,9.1
+575-91-1022,C,Naypyitaw,Member,Male,Health and beauty,47.26,10,23.63,496.23,2019-02-20,14:00,Cash,472.6,4.7619,23.63,7.9
+133-47-7977,C,Naypyitaw,Normal,Female,Home and lifestyle,74.64,1,3.73,78.37,2019-02-20,18:29,Ewallet,74.64,4.7619,3.73,8.9
+443-17-9433,C,Naypyitaw,Normal,Female,Food and beverages,71.32,5,17.83,374.43,2019-01-25,15:57,Cash,356.6,4.7619,17.83,8.2
+733-15-6989,B,Mandalay,Normal,Female,Sports and travel,98.91,3,14.84,311.57,2019-03-28,14:55,Credit card,296.73,4.7619,14.84,8.5
+674-36-3267,A,Yangon,Normal,Female,Sports and travel,64.85,9,29.18,612.83,2019-01-16,10:32,Credit card,583.65,4.7619,29.18,8.6
+855-84-4437,B,Mandalay,Member,Male,Electronic accessories,56.88,7,19.91,418.07,2019-03-19,19:06,Cash,398.16,4.7619,19.91,6.3
+796-64-5540,C,Naypyitaw,Member,Female,Electronic accessories,55.54,10,27.77,583.17,2019-02-08,17:06,Cash,555.4,4.7619,27.77,4.9
+613-77-3010,B,Mandalay,Normal,Male,Electronic accessories,85.39,10,42.7,896.6,2019-02-13,15:02,Cash,853.9,4.7619,42.7,4.1
+809-18-4085,C,Naypyitaw,Normal,Female,Food and beverages,52.61,1,2.63,55.24,2019-01-15,16:42,Ewallet,52.61,4.7619,2.63,8.8
+178-23-3699,B,Mandalay,Normal,Female,Home and lifestyle,30.55,8,12.22,256.62,2019-02-22,18:09,Cash,244.4,4.7619,12.22,5.8
+995-36-9530,A,Yangon,Member,Male,Electronic accessories,89.99,8,36.0,755.92,2019-02-18,15:53,Credit card,719.92,4.7619,36.0,5.4
+235-70-6680,C,Naypyitaw,Normal,Male,Home and lifestyle,39.7,7,13.9,291.8,2019-02-11,14:28,Ewallet,277.9,4.7619,13.9,10.0
+293-18-1361,B,Mandalay,Member,Male,Electronic accessories,20.3,3,3.05,63.95,2019-03-17,15:51,Cash,60.9,4.7619,3.05,7.3
+761-51-8965,C,Naypyitaw,Normal,Male,Fashion accessories,40.96,2,4.1,86.02,2019-02-16,13:17,Ewallet,81.92,4.7619,4.1,8.8
+275-43-4715,B,Mandalay,Normal,Male,Health and beauty,54.85,6,16.46,345.56,2019-03-24,15:37,Ewallet,329.1,4.7619,16.46,7.1
+461-46-8469,A,Yangon,Member,Female,Home and lifestyle,74.0,7,25.9,543.9,2019-02-14,10:54,Cash,518.0,4.7619,25.9,5.1
+279-98-3514,A,Yangon,Member,Female,Food and beverages,97.6,4,19.52,409.92,2019-03-14,18:51,Cash,390.4,4.7619,19.52,6.9
+229-66-5266,C,Naypyitaw,Normal,Female,Fashion accessories,85.35,3,12.8,268.85,2019-01-28,11:45,Credit card,256.05,4.7619,12.8,4.8
+781-50-6633,A,Yangon,Member,Male,Electronic accessories,37.63,9,16.93,355.6,2019-02-09,13:19,Ewallet,338.67,4.7619,16.93,6.3
+408-25-1408,C,Naypyitaw,Normal,Male,Home and lifestyle,83.81,5,20.95,440.0,2019-01-23,18:44,Cash,419.05,4.7619,20.95,4.4
+259-10-9948,B,Mandalay,Normal,Male,Electronic accessories,78.92,7,27.62,580.06,2019-03-12,16:24,Cash,552.44,4.7619,27.62,8.3
+782-28-8243,C,Naypyitaw,Normal,Female,Home and lifestyle,92.36,9,41.56,872.8,2019-03-13,20:23,Ewallet,831.24,4.7619,41.56,6.9
+794-80-2914,A,Yangon,Normal,Female,Electronic accessories,80.14,4,16.03,336.59,2019-01-27,14:48,Ewallet,320.56,4.7619,16.03,6.0
+465-21-6347,B,Mandalay,Member,Female,Sports and travel,82.54,5,20.64,433.34,2019-01-08,12:02,Ewallet,412.7,4.7619,20.64,10.0
+300-12-2369,B,Mandalay,Normal,Female,Health and beauty,88.25,8,35.3,741.3,2019-03-20,13:57,Cash,706.0,4.7619,35.3,6.6
+602-50-9381,A,Yangon,Member,Male,Electronic accessories,35.82,3,5.37,112.83,2019-01-12,10:30,Credit card,107.46,4.7619,5.37,5.3
+478-59-7108,B,Mandalay,Member,Male,Fashion accessories,94.2,8,37.68,791.28,2019-01-01,15:08,Cash,753.6,4.7619,37.68,5.5
+995-81-2435,B,Mandalay,Member,Male,Home and lifestyle,27.91,3,4.19,87.92,2019-01-21,13:39,Cash,83.73,4.7619,4.19,6.0
+395-30-7944,B,Mandalay,Normal,Female,Home and lifestyle,65.35,1,3.27,68.62,2019-03-21,20:36,Credit card,65.35,4.7619,3.27,8.2
+247-36-5968,A,Yangon,Normal,Male,Food and beverages,42.9,4,8.58,180.18,2019-01-15,19:19,Credit card,171.6,4.7619,8.58,9.8
+190-10-7708,B,Mandalay,Normal,Male,Food and beverages,65.96,3,9.89,207.77,2019-01-25,18:27,Cash,197.88,4.7619,9.89,9.0
+681-27-4264,C,Naypyitaw,Member,Male,Fashion accessories,70.16,4,14.03,294.67,2019-02-19,18:53,Cash,280.64,4.7619,14.03,8.0
+942-48-5979,A,Yangon,Normal,Male,Fashion accessories,67.85,2,6.79,142.49,2019-01-17,12:06,Ewallet,135.7,4.7619,6.79,9.8
+368-48-8742,A,Yangon,Member,Male,Electronic accessories,63.9,8,25.56,536.76,2019-02-06,15:35,Cash,511.2,4.7619,25.56,4.4
+760-41-1466,C,Naypyitaw,Member,Male,Electronic accessories,83.99,1,4.2,88.19,2019-01-20,12:48,Ewallet,83.99,4.7619,4.2,7.2
+863-56-8872,C,Naypyitaw,Normal,Male,Sports and travel,34.89,8,13.96,293.08,2019-01-03,11:48,Cash,279.12,4.7619,13.96,5.1
+937-25-7114,C,Naypyitaw,Member,Male,Food and beverages,14.66,7,5.13,107.75,2019-03-09,13:21,Ewallet,102.62,4.7619,5.13,6.3
+427-69-3219,A,Yangon,Normal,Female,Food and beverages,32.24,5,8.06,169.26,2019-03-18,18:17,Cash,161.2,4.7619,8.06,5.3
+751-55-1798,B,Mandalay,Normal,Male,Sports and travel,37.83,6,11.35,238.33,2019-01-19,18:19,Ewallet,226.98,4.7619,11.35,4.5
+298-90-4002,C,Naypyitaw,Member,Female,Sports and travel,24.27,9,10.92,229.35,2019-02-07,17:52,Cash,218.43,4.7619,10.92,4.3
+919-48-5447,C,Naypyitaw,Normal,Female,Sports and travel,29.14,10,14.57,305.97,2019-03-22,15:53,Cash,291.4,4.7619,14.57,8.1
+113-27-9489,A,Yangon,Normal,Male,Home and lifestyle,31.64,3,4.75,99.67,2019-02-07,13:12,Cash,94.92,4.7619,4.75,4.8
+266-23-4569,B,Mandalay,Member,Female,Home and lifestyle,44.2,2,4.42,92.82,2019-02-21,19:21,Credit card,88.4,4.7619,4.42,7.7
+806-77-9717,C,Naypyitaw,Member,Male,Electronic accessories,36.66,1,1.83,38.49,2019-01-31,20:47,Ewallet,36.66,4.7619,1.83,9.3
+938-26-1284,A,Yangon,Normal,Male,Fashion accessories,38.98,10,19.49,409.29,2019-02-20,13:16,Cash,389.8,4.7619,19.49,4.3
+936-66-9570,A,Yangon,Normal,Female,Home and lifestyle,76.41,1,3.82,80.23,2019-01-16,20:25,Ewallet,76.41,4.7619,3.82,6.9
+934-25-4643,C,Naypyitaw,Member,Female,Home and lifestyle,26.6,8,10.64,223.44,2019-01-09,16:20,Cash,212.8,4.7619,10.64,9.7
+314-26-2287,A,Yangon,Normal,Female,Food and beverages,65.36,4,13.07,274.51,2019-02-03,17:02,Cash,261.44,4.7619,13.07,7.6
+143-35-2766,B,Mandalay,Member,Female,Electronic accessories,18.3,8,7.32,153.72,2019-02-18,12:45,Cash,146.4,4.7619,7.32,6.5
+167-48-1168,A,Yangon,Member,Female,Health and beauty,36.95,6,11.09,232.79,2019-01-05,15:01,Ewallet,221.7,4.7619,11.09,6.6
+304-33-6759,C,Naypyitaw,Member,Female,Food and beverages,89.5,1,4.48,93.98,2019-01-22,14:34,Credit card,89.5,4.7619,4.48,8.1
+693-54-6770,B,Mandalay,Member,Female,Electronic accessories,15.47,1,0.77,16.24,2019-01-14,17:19,Ewallet,15.47,4.7619,0.77,8.0
+939-84-1229,A,Yangon,Member,Female,Health and beauty,49.51,9,22.28,467.87,2019-03-07,17:52,Ewallet,445.59,4.7619,22.28,8.6
+104-22-4506,C,Naypyitaw,Normal,Male,Home and lifestyle,99.3,6,29.79,625.59,2019-03-09,19:51,Ewallet,595.8,4.7619,29.79,9.0
+789-23-3963,B,Mandalay,Normal,Male,Electronic accessories,75.72,5,18.93,397.53,2019-03-13,18:56,Credit card,378.6,4.7619,18.93,6.9
+517-24-6149,A,Yangon,Member,Male,Food and beverages,67.45,6,20.24,424.94,2019-02-15,17:51,Ewallet,404.7,4.7619,20.24,6.6
+880-56-5723,B,Mandalay,Member,Female,Fashion accessories,83.78,8,33.51,703.75,2019-03-13,19:57,Ewallet,670.24,4.7619,33.51,5.5
+390-68-6111,B,Mandalay,Normal,Female,Sports and travel,73.87,2,7.39,155.13,2019-03-09,15:56,Cash,147.74,4.7619,7.39,9.4
+293-18-8793,B,Mandalay,Normal,Female,Food and beverages,61.62,7,21.57,452.91,2019-02-21,19:10,Credit card,431.34,4.7619,21.57,9.8
+788-23-7494,B,Mandalay,Normal,Female,Food and beverages,32.95,5,8.24,172.99,2019-03-06,20:47,Cash,164.75,4.7619,8.24,6.6
+811-85-2666,B,Mandalay,Member,Female,Electronic accessories,29.01,5,7.25,152.3,2019-01-17,10:51,Ewallet,145.05,4.7619,7.25,7.1
+305-86-7623,B,Mandalay,Member,Female,Home and lifestyle,18.11,2,1.81,38.03,2019-03-05,12:15,Credit card,36.22,4.7619,1.81,9.3
+385-84-5472,B,Mandalay,Normal,Male,Electronic accessories,37.86,6,11.36,238.52,2019-01-18,19:05,Credit card,227.16,4.7619,11.36,7.1
+596-75-5569,B,Mandalay,Member,Male,Food and beverages,50.57,2,5.06,106.2,2019-03-08,16:27,Cash,101.14,4.7619,5.06,6.1
+609-39-3205,B,Mandalay,Member,Female,Home and lifestyle,33.55,3,5.03,105.68,2019-01-25,10:55,Ewallet,100.65,4.7619,5.03,5.0
+794-13-3934,B,Mandalay,Normal,Male,Food and beverages,98.94,5,24.73,519.43,2019-01-30,14:05,Credit card,494.7,4.7619,24.73,5.5
+198-19-9518,C,Naypyitaw,Normal,Male,Fashion accessories,15.26,5,3.81,80.11,2019-03-12,19:30,Credit card,76.3,4.7619,3.81,6.0
+602-74-5287,B,Mandalay,Normal,Female,Health and beauty,69.58,3,10.44,219.18,2019-02-26,17:56,Ewallet,208.74,4.7619,10.44,9.8
+221-59-8374,B,Mandalay,Normal,Male,Electronic accessories,71.26,7,24.94,523.76,2019-03-14,15:47,Ewallet,498.82,4.7619,24.94,6.9
+281-81-5965,A,Yangon,Member,Male,Electronic accessories,73.4,7,25.69,539.49,2019-01-07,18:45,Cash,513.8,4.7619,25.69,9.8
+498-72-2792,C,Naypyitaw,Normal,Male,Electronic accessories,17.65,5,4.41,92.66,2019-03-16,13:55,Ewallet,88.25,4.7619,4.41,5.4
+157-60-5315,C,Naypyitaw,Normal,Male,Sports and travel,57.23,7,20.03,420.64,2019-03-24,12:57,Cash,400.61,4.7619,20.03,4.8
+428-17-1461,B,Mandalay,Member,Female,Home and lifestyle,41.41,7,14.49,304.36,2019-03-04,10:13,Cash,289.87,4.7619,14.49,5.9
+697-13-6591,C,Naypyitaw,Normal,Female,Electronic accessories,12.1,9,5.45,114.35,2019-01-14,11:33,Cash,108.9,4.7619,5.45,7.9
+459-17-5001,B,Mandalay,Member,Female,Sports and travel,68.4,5,17.1,359.1,2019-03-11,17:24,Credit card,342.0,4.7619,17.1,5.6
+804-18-5995,A,Yangon,Member,Male,Food and beverages,11.4,3,1.71,35.91,2019-01-19,10:18,Credit card,34.2,4.7619,1.71,5.1
+138-68-7921,B,Mandalay,Normal,Male,Food and beverages,11.81,1,0.59,12.4,2019-01-15,14:39,Cash,11.81,4.7619,0.59,7.8
+122-50-7188,C,Naypyitaw,Normal,Male,Sports and travel,94.21,3,14.13,296.76,2019-03-13,20:34,Cash,282.63,4.7619,14.13,4.8
+807-96-4373,A,Yangon,Normal,Male,Electronic accessories,60.77,3,9.12,191.43,2019-01-06,17:25,Credit card,182.31,4.7619,9.12,6.3
+270-88-5907,B,Mandalay,Normal,Male,Fashion accessories,48.5,1,2.43,50.93,2019-01-25,11:41,Credit card,48.5,4.7619,2.43,9.0
+960-78-4507,A,Yangon,Normal,Male,Food and beverages,79.17,5,19.79,415.64,2019-02-25,11:32,Credit card,395.85,4.7619,19.79,4.2
+923-38-2506,B,Mandalay,Member,Male,Fashion accessories,75.06,4,15.01,315.25,2019-02-18,13:16,Credit card,300.24,4.7619,15.01,6.0
+586-64-4436,C,Naypyitaw,Normal,Female,Sports and travel,94.2,7,32.97,692.37,2019-02-25,16:28,Cash,659.4,4.7619,32.97,7.7
+923-48-8092,C,Naypyitaw,Normal,Female,Electronic accessories,47.24,6,14.17,297.61,2019-02-11,13:17,Cash,283.44,4.7619,14.17,6.6
+627-68-9971,C,Naypyitaw,Member,Female,Sports and travel,71.7,10,35.85,752.85,2019-01-04,18:47,Credit card,717.0,4.7619,35.85,5.7
+690-73-4489,A,Yangon,Normal,Male,Health and beauty,71.43,9,32.14,675.01,2019-02-27,15:39,Credit card,642.87,4.7619,32.14,7.6
+973-65-1981,C,Naypyitaw,Member,Male,Electronic accessories,96.32,9,43.34,910.22,2019-02-15,14:43,Ewallet,866.88,4.7619,43.34,8.2
+864-97-5919,A,Yangon,Normal,Male,Fashion accessories,31.26,1,1.56,32.82,2019-01-26,15:25,Ewallet,31.26,4.7619,1.56,5.7
+308-62-5373,C,Naypyitaw,Normal,Female,Fashion accessories,43.01,9,19.35,406.44,2019-02-04,14:36,Credit card,387.09,4.7619,19.35,5.3
+515-40-2860,A,Yangon,Member,Female,Food and beverages,82.39,2,8.24,173.02,2019-02-08,17:42,Cash,164.78,4.7619,8.24,4.5
+597-81-8145,B,Mandalay,Normal,Female,Fashion accessories,52.3,9,23.54,494.24,2019-01-03,19:40,Cash,470.7,4.7619,23.54,6.1
+129-43-5551,A,Yangon,Member,Female,Health and beauty,95.43,6,28.63,601.21,2019-01-29,13:33,Cash,572.58,4.7619,28.63,5.5
+156-20-6143,A,Yangon,Normal,Female,Health and beauty,65.81,7,23.03,483.7,2019-02-11,11:22,Cash,460.67,4.7619,23.03,5.2
+787-94-2479,B,Mandalay,Normal,Female,Fashion accessories,20.04,9,9.02,189.38,2019-01-11,16:59,Credit card,180.36,4.7619,9.02,6.5
+612-25-9551,C,Naypyitaw,Normal,Male,Health and beauty,10.17,2,1.02,21.36,2019-03-26,11:01,Ewallet,20.34,4.7619,1.02,6.5
+225-50-6395,C,Naypyitaw,Normal,Female,Health and beauty,74.57,6,22.37,469.79,2019-03-23,15:42,Ewallet,447.42,4.7619,22.37,6.8
+209-32-4507,A,Yangon,Normal,Male,Electronic accessories,97.7,3,14.66,307.76,2019-01-04,16:59,Credit card,293.1,4.7619,14.66,9.1
+602-78-7139,A,Yangon,Member,Male,Sports and travel,93.6,5,23.4,491.4,2019-01-23,15:08,Cash,468.0,4.7619,23.4,8.0
+352-45-3374,C,Naypyitaw,Normal,Male,Home and lifestyle,56.43,8,22.57,474.01,2019-02-16,19:55,Cash,451.44,4.7619,22.57,7.7
+760-87-1570,A,Yangon,Member,Female,Fashion accessories,38.0,1,1.9,39.9,2019-02-05,19:08,Cash,38.0,4.7619,1.9,5.2
+754-99-6945,B,Mandalay,Member,Female,Health and beauty,22.9,8,9.16,192.36,2019-03-14,18:42,Cash,183.2,4.7619,9.16,7.2
+502-42-5929,A,Yangon,Member,Female,Fashion accessories,43.69,6,13.11,275.25,2019-03-01,11:48,Ewallet,262.14,4.7619,13.11,9.3
+746-50-7656,B,Mandalay,Member,Male,Health and beauty,59.23,7,20.73,435.34,2019-03-14,11:30,Cash,414.61,4.7619,20.73,6.8
+854-62-6451,B,Mandalay,Normal,Female,Home and lifestyle,87.89,3,13.18,276.85,2019-02-04,16:23,Credit card,263.67,4.7619,13.18,5.8
+618-18-6764,B,Mandalay,Normal,Male,Electronic accessories,56.68,10,28.34,595.14,2019-02-18,14:39,Ewallet,566.8,4.7619,28.34,6.6
+756-92-4010,A,Yangon,Normal,Female,Food and beverages,29.61,9,13.32,279.81,2019-03-19,11:20,Ewallet,266.49,4.7619,13.32,9.5
+412-50-2347,C,Naypyitaw,Member,Female,Fashion accessories,28.66,4,5.73,120.37,2019-02-19,12:32,Credit card,114.64,4.7619,5.73,9.0
+881-26-7722,C,Naypyitaw,Normal,Male,Electronic accessories,22.5,1,1.12,23.62,2019-03-22,17:31,Credit card,22.5,4.7619,1.12,7.5
+366-32-6367,A,Yangon,Normal,Female,Food and beverages,55.91,8,22.36,469.64,2019-01-04,16:29,Cash,447.28,4.7619,22.36,5.6
+502-58-4677,A,Yangon,Member,Female,Health and beauty,40.84,3,6.13,128.65,2019-02-27,14:29,Credit card,122.52,4.7619,6.13,4.6
+741-39-2457,C,Naypyitaw,Normal,Female,Fashion accessories,16.57,10,8.29,173.99,2019-01-17,19:11,Ewallet,165.7,4.7619,8.29,7.6
+510-89-8027,A,Yangon,Normal,Female,Food and beverages,26.0,3,3.9,81.9,2019-03-20,13:12,Cash,78.0,4.7619,3.9,4.5
+680-25-1231,A,Yangon,Normal,Male,Home and lifestyle,88.82,9,39.97,839.35,2019-01-27,11:25,Cash,799.38,4.7619,39.97,9.8
+329-36-4121,A,Yangon,Normal,Male,Home and lifestyle,94.99,8,38.0,797.92,2019-03-05,11:04,Cash,759.92,4.7619,38.0,7.6
+541-36-4531,A,Yangon,Normal,Female,Electronic accessories,99.02,2,9.9,207.94,2019-03-26,17:06,Cash,198.04,4.7619,9.9,6.4
+129-47-5289,A,Yangon,Member,Male,Health and beauty,38.4,6,11.52,241.92,2019-01-12,11:41,Cash,230.4,4.7619,11.52,5.6
+800-92-8506,C,Naypyitaw,Member,Female,Electronic accessories,41.04,4,8.21,172.37,2019-01-09,14:29,Cash,164.16,4.7619,8.21,4.9
+507-97-4476,C,Naypyitaw,Normal,Male,Home and lifestyle,48.89,1,2.44,51.33,2019-01-13,16:57,Cash,48.89,4.7619,2.44,4.9
+197-81-1962,A,Yangon,Member,Male,Health and beauty,56.97,8,22.79,478.55,2019-01-18,16:04,Cash,455.76,4.7619,22.79,5.2
+720-95-1745,B,Mandalay,Member,Male,Electronic accessories,14.93,7,5.23,109.74,2019-01-13,17:29,Cash,104.51,4.7619,5.23,7.9
+504-95-7076,B,Mandalay,Member,Female,Sports and travel,17.86,6,5.36,112.52,2019-02-09,10:34,Cash,107.16,4.7619,5.36,5.4
+615-73-6557,A,Yangon,Normal,Female,Food and beverages,43.49,3,6.52,136.99,2019-01-07,14:13,Credit card,130.47,4.7619,6.52,6.8
+543-28-5266,C,Naypyitaw,Member,Male,Food and beverages,99.14,5,24.79,520.49,2019-03-30,19:58,Ewallet,495.7,4.7619,24.79,6.5
+992-45-6907,B,Mandalay,Normal,Male,Health and beauty,17.26,9,7.77,163.11,2019-01-29,10:14,Cash,155.34,4.7619,7.77,4.1
+949-43-9470,C,Naypyitaw,Normal,Male,Health and beauty,18.57,9,8.36,175.49,2019-02-10,17:20,Cash,167.13,4.7619,8.36,5.1
